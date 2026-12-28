@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Join Motherhearted</title>
+<meta name="description" content="A devotional path of restoration for the mother who has carried too much, held in divine grace.">
+<meta name="robots" content="noindex">
+<link rel="icon" href="/favicon.ico" sizes="32x32"><link rel="icon" href="/favicon.svg" type="image/svg+xml"><link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="preload" href="/join-assets/nt-fabulous.woff" as="font" type="font/woff" crossorigin>
+<style>
+@font-face{font-family:"NT Fabulous";src:url(/join-assets/nt-fabulous.woff) format("woff");font-display:swap}
+@font-face{font-family:"Red Hat Display";src:url(/join-assets/red-hat.woff2) format("woff2");font-weight:300 900;font-display:swap}
+@font-face{font-family:Lora;src:url(/funnel-assets/lora-latin-400-normal.woff2) format("woff2");font-display:swap}
+@font-face{font-family:Lora;font-style:italic;src:url(/funnel-assets/lora-latin-400-italic.woff2) format("woff2");font-display:swap}
+:root{--wine:#671d2d;--plum:#4d0039;--cream:#f6f1ea;--sand:#e7d7c1;--teal:#2b5a64;--ink:#262626}
+*{box-sizing:border-box}html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--wine);color:var(--cream);font:400 21px/1.8 "Red Hat Display",sans-serif;overflow-x:hidden}
+img{display:block;max-width:100%;height:auto}p,h1,h2,h3,ul,figure,blockquote{margin:0}
+p+p{margin-top:1.8em}ul{padding-left:1.4em}b{font-weight:700}
+section{position:relative;overflow:hidden;isolation:isolate}
+.fab{font-family:"NT Fabulous",Georgia,serif;font-weight:400;line-height:1.15}
+.caps{text-transform:uppercase}.c{text-align:center}
+.w{width:min(100% - 56px,var(--m,730px));margin-inline:auto}
+.bg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:-2}
+.fade::after{content:"";position:absolute;inset:auto 0 0;height:var(--h,60%);background:linear-gradient(0deg,var(--to) 0%,transparent 100%);z-index:-1}
+.join{display:block;width:min(100%,var(--b,350px));margin-inline:auto;border-radius:999px;transition:transform .25s}
+.join:hover{transform:scale(1.03)}:focus-visible{outline:3px solid #f0cf7d;outline-offset:4px}
+.card{background:var(--cream);border-radius:65px}
+[hidden]{display:none!important}
+/* hero */
+.hero{background:#000;min-height:888px;display:flex;align-items:center;--to:var(--wine);--h:100%;padding:64px 0 48px}
+.hero .bg{opacity:.8}.hero .w{--m:850px}.hero h1{margin:0 auto}.hero h1 img{width:100%}
+.hero .lead{font-size:38px;line-height:1.1;color:#fff;margin-top:-4px}
+.hero .sub{font-size:20px;line-height:1.3;color:#fff;max-width:600px;margin:22px auto 26px}
+.hero .price{font-size:17px;color:#fff;margin-top:22px}
+/* welcome */
+.welcome{background:var(--wine);--to:var(--plum);--h:1205px;padding-bottom:90px}
+.welcome .card{--m:949px;color:var(--wine);padding:68px 0 118px}.welcome .card .w{--m:727px}
+h2.caps{font-size:30px;line-height:1.5;font-weight:700}
+.welcome .card h2{margin-bottom:18px}
+.rose{width:165px;margin:-70px auto 26px;position:relative}
+.weight{--m:671px}.weight h2{margin:0 -40px 28px;line-height:1.3}
+.weight li+li{margin-top:0}.weight ul+p{margin-top:1.8em}
+.two{--m:1054px;display:grid;grid-template-columns:506px 1fr;gap:32px;align-items:center;margin-top:70px}
+.pair{position:relative;height:532px}.pair img{position:absolute;object-fit:cover}
+.pair img:first-child{width:356px;height:392px;left:131px;top:0;object-position:60% 60%}.pair img:last-child{width:394px;height:433px;left:0;top:99px}
+.big{--m:935px;font-size:38px;line-height:1.2}.two+.big{margin-top:60px}.big p+p{margin-top:1.2em}
+/* inside */
+.inside{background:#671d30;padding:89px 0 135px}.inside .bg{opacity:.3}
+.inside .card{--m:949px;color:var(--plum);padding:62px 0 80px;font-size:22px;line-height:1.7;letter-spacing:.03em}
+.inside h2{font-size:54px;letter-spacing:0;margin-bottom:22px}.inside .in{--m:736px}
+.cols{--m:820px;display:grid;grid-template-columns:1fr 1fr;gap:28px;margin-top:28px}.cols li+li{margin-top:1.7em}
+/* radiant */
+.radiant{background:#300303;min-height:889px;display:grid;align-items:center;--to:var(--wine);--h:209px;padding:110px 0}
+.radiant .bg{opacity:.3}.radiant .w{--m:842px}.radiant h2{font-size:54px;line-height:1.1;color:#fff;margin-bottom:26px}
+.radiant p{font-size:22px;line-height:1.7;letter-spacing:.03em;color:#fff;margin-bottom:44px}
+/* petals */
+.path{background:var(--wine);--to:var(--plum);--h:889px;padding:70px 0 64px}
+.mark{width:min(100%,706px);margin:0 auto}.path h2{font-size:36px;line-height:1.3;margin:16px 0 44px}
+.path .rh{font-size:23px;color:#fff;margin-bottom:36px}.path .body{color:#fff}
+.flower{position:relative;width:min(100% - 40px,773px);margin:62px auto 68px}.flower img{width:100%}
+.flower span{position:absolute;transform:translate(-50%,-50%);font-size:38px;line-height:1.2;text-align:center;white-space:nowrap}
+.path .big{margin-bottom:44px}.path .last{--m:708px;font-weight:300;color:#fff}
+.petal{display:grid;grid-template-columns:1fr 1fr;min-height:648px;color:var(--cream)}
+.petal>img{width:100%;height:100%;object-fit:cover;min-height:648px;position:absolute;inset:0 0 0 auto;width:42%}
+.petal>div{grid-column:1;align-self:center;justify-self:end;width:431px;margin-right:max(0px,calc(50vw - 50vw));text-align:center}
+.petal.l>img{inset:0 auto 0 0}.petal.l>div{grid-column:2;justify-self:start;color:var(--ink)}
+.petal small{display:block;font-size:32px;line-height:1.2;margin-bottom:26px}.petal h3{font-size:63px;line-height:1.2;margin-bottom:20px}
+.petal p{font-size:21px;line-height:1.5;font-weight:300;max-width:403px;margin:auto}.petal.l p{font-weight:400}
+/* flow */
+.flow{background:#4e423c;padding:76px 0 76px}.flow>.bg{height:889px;opacity:.1;object-position:40% 40%}
+.flow h2{font-size:54px;color:#fff}.flow .caps{font-size:26px;letter-spacing:.03em;font-weight:700;color:#fff;line-height:1.5}
+.flow .intro{--m:775px;line-height:1.5;letter-spacing:.03em;color:#fff;margin-top:12px}.flow .intro p+p{margin-top:1.5em}
+.flow .thru{margin:78px 0 28px}
+.cards{width:min(100% - 48px,1454px);margin:auto;display:grid;grid-template-columns:repeat(4,1fr);gap:22px;color:#000}
+.cards article{background:var(--cream);border-radius:58px;padding:29px 29px 40px;text-align:center;line-height:1.4;letter-spacing:.03em}
+.cards img{width:100%;aspect-ratio:288/187;object-fit:cover;border-radius:41px}
+.cards h3{font-size:26px;line-height:1.3;min-height:2.6em;display:grid;place-items:center;margin:20px auto 14px;max-width:250px}.cards p{max-width:250px;margin:auto}
+.sanct{--m:1128px;background:var(--cream);border-radius:58px;color:#000;display:grid;grid-template-columns:560px 1fr;align-items:center;min-height:544px;margin:158px auto 0;padding-left:128px;position:relative}
+.sanct .caps{color:var(--ink)}.sanct h3{font-size:45px;line-height:1.5}.sanct p:last-child{line-height:1.7;letter-spacing:.03em;margin-top:16px}
+.sanct img{position:absolute;width:365px;right:86px;top:50%;transform:translateY(-50%) rotate(5deg)}
+.flow .bon{font-size:100px;margin:150px 0 0;line-height:1.2;letter-spacing:.03em}
+.flow .trio{width:min(100% - 20px,1149px);margin:-30px auto -170px}
+.gifts{position:relative;--m:1040px;display:grid;grid-template-columns:repeat(3,1fr);gap:40px;color:#fff;line-height:1.7;letter-spacing:.03em;margin-bottom:56px}.gifts b{display:block}
+/* words */
+.words{background:#052b33;min-height:580px;display:grid;align-items:center;padding:70px 0}.words .bg{opacity:.2}
+.words .w{--m:986px;display:grid;grid-template-columns:52px 1fr 52px;gap:24px;align-items:center}
+.words button{width:52px;height:52px;border:1.5px solid #fff;border-radius:50%;background:none;color:#fff;cursor:pointer;padding:0;display:grid;place-items:center}
+.words button:hover{background:#fff2}.words svg{width:22px}
+.quotes{display:grid;color:#fff;font-family:Lora,Georgia,serif;text-align:center}.quotes figure{grid-area:1/1;opacity:0;visibility:hidden;transition:opacity .4s}
+.quotes figure.on{opacity:1;visibility:visible}.quotes blockquote{font-size:27px;line-height:1.45}.quotes figcaption{font-style:italic;font-size:21px;line-height:1.3;text-transform:uppercase;margin-top:28px}
+/* mission */
+.mission{background:var(--wine);padding:120px 0 130px;color:#fff}.mission .t{font-size:36px;line-height:1.3;color:var(--cream)}
+.mission .mark{margin-top:8px;margin-bottom:66px}.mission h3{font-size:25px;font-weight:700;margin-bottom:16px}.mission .w{--m:566px}
+.mission p{font-weight:300}.mission p+h3{margin-top:64px}.mission .end{font-weight:400}
+/* lucinda */
+.meet{background:var(--teal);--to:#1a0868;--h:1200px;padding:60px 0 96px;color:#fff;font-size:17px;line-height:1.7;letter-spacing:.03em}
+.meet h2{font-size:100px;line-height:.9;letter-spacing:0;color:var(--cream)}
+.meet .face{width:293px;height:287px;object-fit:cover;margin:-22px auto 0;position:relative;z-index:-1}.meet .sig{width:min(100%,483px);margin:-46px auto 18px}
+.meet .intro{--m:751px}.meet .story{--m:984px;display:grid;grid-template-columns:432px 1fr;gap:50px;margin-top:70px}
+.meet .story img{width:432px;height:750px;object-fit:cover;border-radius:30px}.meet p+p{margin-top:1.7em}
+/* enroll */
+.enroll{background:var(--cream);color:#000;--to:var(--sand);--h:676px;padding:141px 0 110px;font-size:22px;line-height:1.7;letter-spacing:.03em}.enroll .bg{opacity:.1;z-index:-1}
+.enroll .w{--m:670px}.enroll h2{font-size:68px;line-height:1.1;letter-spacing:0;margin:0 -60px 20px}
+.enroll .amt{font-size:70px;color:#047163;line-height:1.1;margin:8px 0}.enroll s{font-weight:700}.enroll .join{--b:420px;margin-top:38px}
+.soon{font-weight:700;margin-top:26px}
+footer{background:#2a0915;color:var(--cream);font-size:13px;line-height:1.8;padding:30px 0}footer a{color:inherit}
+@media(max-width:1199px) and (min-width:821px){
+.two{grid-template-columns:44% 1fr}.pair{zoom:.84}.cards{grid-template-columns:1fr 1fr;max-width:760px}.sanct{padding-left:60px;grid-template-columns:55% 1fr}.sanct img{width:300px;right:40px}.petal>div{width:min(431px,92%)}.meet .story{grid-template-columns:38% 1fr}.meet .story img{width:100%}.flow .trio{margin-bottom:-110px}}
+@media(max-width:820px){
+body{font-size:17.5px;line-height:1.55}
+.hero{min-height:690px;padding:52px 0 30px}.hero .w{width:min(100% - 44px,560px)}.hero .lead{font-size:26px;line-height:1.2;margin-top:4px}.hero .sub{font-size:16.5px;line-height:1.4;margin:18px auto 20px}.hero .join{--b:278px}
+.w{width:calc(100% - 64px)}.card.w{width:calc(100% - 44px)}.card .w{width:calc(100% - 48px)}
+h2.caps{font-size:23px;line-height:1.4}.welcome .card{padding:54px 0 96px}.rose{width:120px;margin-top:-56px}
+.weight h2{margin:0 0 20px}.two{grid-template-columns:1fr;gap:36px;margin-top:48px}
+.pair{height:auto;aspect-ratio:311/330;width:min(100%,360px);margin:auto}.pair img:first-child{width:68%;height:83%;left:32%;top:17%}.pair img:last-child{width:78%;height:89%;left:0;top:0}
+.big{font-size:24px;line-height:1.3}.welcome{padding-bottom:64px}
+.inside{padding:24px 0 56px}.inside .card{padding:48px 0;font-size:17px;border-radius:52px}.inside h2,.radiant h2,.flow h2{font-size:34px}.cols{grid-template-columns:1fr;gap:1.7em}
+.radiant{min-height:714px;padding:80px 0}.radiant .bg{object-position:28% 50%}.radiant p{font-size:17px}
+.path{padding:44px 0 56px}.path h2{font-size:22px;margin:10px 0 26px}.path .rh{font-size:17px;margin-bottom:24px}.flower{margin:34px auto 40px;width:calc(100% - 32px)}.flower span{font-size:clamp(17px,5.4vw,30px)}
+.petal,.petal.l{display:block;min-height:0;padding-bottom:56px}.petal>img,.petal.l>img{position:static;width:100%;height:auto;aspect-ratio:4/3;min-height:0}.petal>div,.petal.l>div{width:auto;margin:36px 32px 0}
+.petal small{font-size:25px;margin-bottom:8px}.petal h3{font-size:44px;margin-bottom:12px}.petal p{font-size:17px}
+.flow{padding:44px 0 52px}.flow .caps{font-size:18px}.flow .thru{margin:52px 0 22px;font-size:23px}.flow .intro{font-size:17px}
+.cards{grid-template-columns:1fr;gap:28px;max-width:360px;font-size:17.5px}.cards h3{font-size:22px;min-height:0}
+.sanct{display:flex;flex-direction:column;text-align:center;padding:36px 26px 44px;margin-top:36px;width:calc(100% - 48px);max-width:360px}.sanct img{position:static;transform:rotate(5deg);width:190px;order:-1;margin-bottom:26px}.sanct h3{font-size:30px}
+.flow .bon{font-size:48px;margin-top:56px}.flow .trio{margin:0 auto -34px}.gifts{grid-template-columns:1fr;gap:34px;font-size:17px;margin-bottom:40px}
+.words .w{width:calc(100% - 28px);grid-template-columns:44px 1fr 44px;gap:8px}.words button{width:44px;height:44px}.quotes blockquote{font-size:20px}.quotes figcaption{font-size:17px}
+.mission{padding:56px 0 64px}.mission .t{font-size:23px}.mission .mark{margin-bottom:40px}.mission h3{font-size:19px;margin-bottom:10px}.mission p+h3{margin-top:42px}
+.meet{padding:36px 0 56px;font-size:17px;line-height:1.55}.meet h2{font-size:38px;line-height:1.05}.meet .face{width:min(100%,340px);height:auto;aspect-ratio:1;margin-top:26px}.meet .sig{margin-top:-60px}
+.meet .story{grid-template-columns:1fr;gap:32px;margin-top:44px}.meet .story img{width:100%;height:auto;aspect-ratio:305/247;object-position:50% 45%}
+.enroll{padding:80px 0 70px;font-size:17.5px}.enroll h2{font-size:48px;margin:0 0 16px}.enroll .join{--b:320px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.join,.quotes figure{transition:none}}
+</style></head><body>
+<main>
+<section class="hero fade c">
+<video class="bg" autoplay muted loop playsinline poster="/join-assets/hero.jpg" aria-hidden="true"><source src="/join-assets/hero.mp4" type="video/mp4"></video>
+<div class="w"><h1><img src="/join-assets/logo.webp" width="1400" height="600" alt="Motherhearted" fetchpriority="high"></h1>
+<p class="lead fab">A devotional path of restoration for the mother who has carried too much, held in divine grace</p>
+<p class="sub caps">Holding everything together. Falling apart inside. This is where you come back to yourself.</p>
+<a class="join" href="#enroll"><img src="/join-assets/button.webp" width="738" height="249" alt="Join us inside"></a>
+<p class="price" data-priced hidden><b><span data-label></span>: <span data-price></span> for lifetime access</b><span data-note></span></p></div></section>
+
+<section class="welcome fade">
+<div class="card w c"><div class="w"><h2 class="caps">Dear Mother, welcome to the holy ministry of motherhood.</h2>
+<p>I believe with my whole heart that those of us who have poured ourselves into our families — our bodies, our time, our prayers, our steady devotion — are being called into a deeper way of mothering… one that includes us, too.</p>
+<p>We are here to remember that motherhood is not just survival. It is sacred work.<br>The work of presence. The work of tenderness. The work of choosing love even on the days we feel stretched thin.</p>
+<p>Not in loud or performative ways, but in the quiet heroism of showing up again and again. This is our nurturing, holy leadership and it deserves to be tended, honored, and restored.</p></div></div>
+<img class="rose" src="/join-assets/rose-gold.webp" width="400" height="600" alt="">
+<div class="w weight"><h2 class="caps c">And yet, mother, I know: you hold so much.</h2>
+<ul><li>You carry the weight of emotions no one sees — the hope, the fear, the fierce devotion.</li><li>You’ve prayed prayers no one will ever hear, and held things in your heart that felt too heavy to name.</li></ul>
+<p>There have been moments where you tried to stay strong for everyone else… moments when you smiled even though your spirit felt tired…<br>moments when you gave one more piece of yourself because someone needed you.</p>
+<p>You may feel exhausted, stretched thin, or at the edge of your capacity.</p>
+<p><b>Even as a woman with enormous strength, it’s a lot.</b><br>You care so deeply for your children, your family, your home, your world.<br>And in that caring, you’ve learned to carry more than most people will ever understand.</p></div>
+<div class="w two"><div class="pair"><img src="/join-assets/crystals.webp" alt="" loading="lazy"><img src="/join-assets/mother-child.webp" alt="A woman with her eyes closed in golden light, hand over her heart" loading="lazy"></div>
+<div><p>Sometimes it all feels overwhelming, doesn’t it? There are moments you wonder if, somewhere along the way, you slowly poured out more than you had to give.</p>
+<p>When life becomes a swirl of tending, managing, praying, comforting, and holding everyone else… it can feel like you’re here, but not fully in yourself.</p>
+<p>Like you’re moving through your days, but not truly living them. Like your heart longs to stay soft and open, but exhaustion keeps closing the door.</p>
+<p>But hear this, mother: you were never meant to carry everything alone.</p><p>And you were never meant to lose yourself in the name of love.</p></div></div>
+<div class="w big fab c"><p>Throughout the journey, you’ll receive Motherhearted teachings, prayers, and creative invitations that meet you where you are in the real rhythms of motherhood.</p>
+<p>Each of the five lessons offers a different kind of nourishment: a softening, a returning, a remembering, a reopening, and a restoring.</p>
+<p>Some moments will feel like a gentle breath of reflection.<br>Others will invite you into deeper grounding practices or tender creative rituals that reconnect you to your heart.</p></div></section>
+
+<section class="inside"><img class="bg" src="/join-assets/story-bg.webp" alt="" loading="lazy">
+<div class="card w"><div class="w in c"><h2 class="fab">What You Will Find Inside</h2><p>Inside this gentle 5-lesson Motherhearted™ journey, you’ll receive teachings, prayers, and simple practices designed to restore your emotional strength and help you feel like yourself again.</p></div>
+<div class="w cols"><ul><li><b>Heart-Softening Reflections:</b> tender guided moments to release tension, guilt, and emotional weight you were never meant to carry.</li><li><b>Sacred Daily Rhythms:</b> short journaling, breath, and prayer practices that bring peace and presence back into your everyday life.</li><li><b>Creative Nourishment:</b> intuitive art-making session and soul-expression invitations to reconnect you with your inner voice and feminine spirit.</li></ul>
+<ul><li><b>Anointing &amp; Blessing Practices:</b> simple, grounding rituals to root you in God’s presence and restore your sense of spiritual safety.</li><li><b>The Motherhearted Rule of Life (Bonus):</b> a gentle template to craft a personal rhythm of rest, self-care, prayer, and emotional tending.</li><li><b>Seasonal Heart Check-Ins:</b> gentle prompts and mini-practices to help you stay emotionally grounded and connected to God’s peace throughout the changing seasons of motherhood.</li></ul></div></div></section>
+
+<section class="radiant fade c"><img class="bg" src="/join-assets/mother-bg.webp" alt="" loading="lazy">
+<div class="w"><h2 class="fab">At the end of our time together, you will feel more replenished, rooted, and radiant.</h2>
+<p class="caps">Not carrying the emotional weight of everyone else, but standing in your own quiet, sacred strength.<br>You will know yourself not only as mother,<br>but as a beloved daughter — steady, whole, and gently restored.</p>
+<a class="join" href="#enroll"><img src="/join-assets/button.webp" width="738" height="249" alt="Join us inside"></a></div></section>
+
+<section class="path fade c"><div class="w" style="--m:935px"><img class="mark" src="/join-assets/wordmark.webp" width="1400" height="273" alt="Motherhearted"><h2 class="caps">is a five petaled path of the rose</h2></div>
+<div class="w body"><p class="rh caps">Each step of this path is a rhythm of restoration.<br>Part ceremony, part sanctuary, part anointing.</p>
+<p>This is a living journey designed to meet you right where you are, in the real textures of motherhood.</p>
+<p>As you walk this path, everything begins to soften. Your breath. Your heart. Your home. The sharp edges of exhaustion start to ease. The striving loosens. Peace and presence return. God’s love rises again as the quiet heartbeat within you.</p></div>
+<div class="flower fab"><img src="/join-assets/red-rose.webp" width="709" height="694" alt="" loading="lazy">
+<span style="left:24%;top:30%">Forgiveness</span><span style="left:61%;top:19%">Surrender</span><span style="left:85%;top:50%">Daily<br>Miracles</span><span style="left:56%;top:80%">Sacred<br>Strength</span><span style="left:21%;top:65%">Presence</span><span style="left:50%;top:50%;opacity:.8">ANOINTING</span></div>
+<div class="w big fab"><p>Together, these form the rhythm of being Motherhearted: soft yet strong, humble yet holy, grounded yet gently overflowing.</p></div>
+<div class="w last"><p>The Motherhearted journey unfolds like a wild rose — strength and tenderness held together in quiet harmony. At the center is Anointing, the presence of God that nourishes every part of your life with peace and gentle renewal.</p><p>Each practice, prayer, and creative ritual draws you closer to this center, restoring what felt lost and bringing fresh softness, clarity, and grace into the rhythms of your everyday motherhood.</p></div></section>
+
+<section class="petal" style="background:var(--wine)"><img src="/join-assets/petal-1.webp" alt="" loading="lazy"><div><small class="caps">Petal 1</small><h3 class="fab">Forgiveness</h3><p>The softening of the heart. Releasing tension and emotional weight toward yourself, your children, and your story. Letting go of what you were never meant to hold alone.</p></div></section>
+<section class="petal l" style="background:var(--cream)"><img src="/join-assets/petal-2.webp" alt="" loading="lazy"><div><small class="caps">Petal 2</small><h3 class="fab">Surrender</h3><p>Laying down what has been heavy on your spirit and trusting God with what you can no longer carry.</p></div></section>
+<section class="petal" style="background:var(--teal)"><img src="/join-assets/petal-3.webp" alt="" loading="lazy"><div><small class="caps">Petal 3</small><h3 class="fab">Daily Miracles</h3><p>Opening your eyes to grace in the ordinary.<br>Seeing God’s hand in the small, simple rhythms that make up the real texture of your everyday life.</p></div></section>
+<section class="petal l" style="background:var(--sand)"><img src="/join-assets/petal-4.webp" alt="" loading="lazy"><div><small class="caps">Petal 4</small><h3 class="fab">Sacred Strength</h3><p>Remembering your worth as a beloved daughter. Finding courage, tenderness, and resilience rooted in God’s love rather than depletion.</p></div></section>
+<section class="petal" style="background:var(--plum)"><img src="/join-assets/petal-5.webp" alt="" loading="lazy"><div><small class="caps">Petal 5</small><h3 class="fab">Presence</h3><p>Living from your center — where faith, clarity, and love meet. The quiet wholeness that naturally arises when your heart has been restored.</p></div></section>
+
+<section class="flow"><img class="bg" src="/join-assets/palm-wall.webp" alt="" loading="lazy">
+<div class="w intro c"><h2 class="fab">How the Experience Flows</h2><p class="caps" style="margin:14px 0 10px">A self-paced devotional journey</p>
+<p style="margin:0">Inside Motherhearted™, you’ll receive five guided teachings — each paired with a simple practice, prayer, or creative invitation that brings softness and peace back into your daily rhythm.</p><p>These lessons are soulful, nourishing, and designed to meet you right where you are in the real textures of motherhood.</p><p>Move at your own pace. There is no rush, no pressure, no falling behind — only a steady return to presence and grace.</p></div>
+<p class="caps c thru">What you’ll move through</p>
+<div class="cards"><article><img src="/join-assets/flow-1.webp" alt="" loading="lazy"><h3>Motherhearted Exploration</h3><p>Heart-softening reflections and teachings on forgiveness, surrender, and emotional release.</p></article>
+<article><img src="/join-assets/flow-2.webp" alt="" loading="lazy"><h3>Quiet Creative Practice</h3><p>Simple journaling, breath prayer, or intuitive art-making to reconnect you with your inner voice.</p></article>
+<article><img src="/join-assets/flow-3.webp" alt="" loading="lazy"><h3>Everyday Anointing</h3><p>Small grounding rituals that root you in God’s presence and restore your sense of spiritual safety.</p></article>
+<article><img src="/join-assets/flow-4.webp" alt="" loading="lazy"><h3>Embodied Peace</h3><p>Gentle movement or somatic stillness invitations to settle your nervous system and reconnect with your body.</p></article></div>
+<div class="w sanct"><div class="c"><p class="caps">Ongoing</p><h3 class="fab">The Sanctuary Space</h3><p><b>Your private online home with the 5 lessons, guided prayers, and creative rituals.</b><br>Return anytime you need grounding, nourishment, or a moment to breathe.</p></div><img src="/join-assets/phone.webp" width="307" height="600" alt="The Motherhearted audio playing on a phone" loading="lazy"></div>
+<h2 class="fab bon c">BONUSES</h2><img class="trio" src="/join-assets/bonuses.webp" width="1600" height="1280" alt="Three bonuses: Rose Healing Heart meditation, Motherhearted Rule of Life template, and Art of Anointing prayer and ritual guide" loading="lazy">
+<div class="w gifts c"><p><b>Healing Heart Audio<br>(Guided Prayer + Sound Journey)</b>A restorative audio to soften your heart, release emotional heaviness, and reconnect with God’s love. Listen anytime you need comfort, grounding, or peace.</p><p style="margin:0"><b>Motherhearted Rule<br>of Life Template</b>A simple sacred framework to gently shape your daily and weekly rhythm of prayer, self-care, and creative devotion so your life feels nourishing instead of draining.</p><p style="margin:0"><b>Anointing Ritual Guide<br>(with Oils and Prayers)</b>A gentle step-by-step guide to create your own anointing ritual at home, with suggested oils, scriptures, and prayers for surrender, blessing, and emotional renewal.</p></div>
+<a class="join" href="#enroll"><img src="/join-assets/button.webp" width="738" height="249" alt="Join us inside"></a></section>
+
+<section class="words" aria-label="Kind words"><img class="bg" src="/join-assets/testimonial-bg.webp" alt="" loading="lazy"><div class="w">
+<button type="button" data-go="-1" aria-label="Previous"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M20 12H4m6-6-6 6 6 6"/></svg></button>
+<div class="quotes" aria-live="polite"><figure class="on"><blockquote>“In a world that often makes women feel like they’re ‘too much,’ Holy Hot Visibility is a courageous call to overcome limiting beliefs and step boldly into your power. Lucinda blends spiritual insight with authentic branding guidance. Bravo!”</blockquote><figcaption>– Crystal Andrus Morissette<br>featured on Oprah</figcaption></figure>
+<figure><blockquote>“Lucinda truly listens, encourages, and guides with wisdom and care. These 9 weeks have been an eye-opener on so many levels. I’ve shifted my direction again with my brand to make sure it comes fully from my heart. I am grateful for this journey and her compassionate guidance.”</blockquote><figcaption>– Helena Basso</figcaption></figure>
+<figure><blockquote>“My fear level has lessened significantly. I now feel ready to launch my website and coaching business. Lucinda is masterful at holding space and guiding reflections, meditations, and crafting personal visibility plans.”</blockquote><figcaption>– Sharon Eistetter</figcaption></figure>
+<figure><blockquote>“Lucinda heard and saw me in my wholeness. I’ve been able to articulate my offerings clearly and step more fully into visibility.”</blockquote><figcaption>– Lynette McCormack</figcaption></figure>
+<figure><blockquote>“This program goes far beyond branding strategy. It provides a deeper reflection of who we are and how to articulate what we stand for.”</blockquote><figcaption>– Indigo B., WILDE Tribe</figcaption></figure></div>
+<button type="button" data-go="1" aria-label="Next"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M4 12h16m-6-6 6 6-6 6"/></svg></button></div></section>
+
+<section class="mission c"><p class="t caps"><b>The mission of</b></p><img class="mark" style="width:min(100% - 56px,706px)" src="/join-assets/wordmark.webp" width="1400" height="273" alt="Motherhearted" loading="lazy">
+<div class="w"><h3 class="caps">Motherhood is sacred work</h3><p>Motherhood holds both strength and tenderness. The mission of Motherhearted is to restore the holiness, dignity, and quiet courage of mothers — reminding you that nurturing is not small, and your love has always carried sacred weight.</p>
+<h3 class="caps">Healing the heart of motherhood</h3><p>We are here to tend the heart of the mother herself. To remember that when a mother is restored, her home softens, her presence strengthens, and generations feel the ripple. This work restores what depletion tried to take and makes room for beauty, peace, and God’s grace in the everyday moments of life.</p>
+<h3 class="caps">All of it is holy</h3><p>Inside Motherhearted™, we honor the wholeness of your life — the spiritual and the practical, the quiet and the chaotic, the ancient wisdom and the modern demands. Nothing is separate. Everything you carry matters. All of it is holy.</p>
+<h3 class="caps">The Motherhearted way</h3><p>We walk with mothers who love deeply, give generously, and are ready to be nourished in return. This journey invites you to live from overflow instead of exhaustion, from grace instead of guilt, from centered presence instead of constant strain.</p>
+<h3 class="caps">A gentle restoration</h3><p class="end">This is the heart of Motherhearted™ —<br>a simple, sacred invitation to remember who you are, to stand in quiet strength, and to let your restored heart shape your home, your rhythms, and your life with God.</p></div></section>
+
+<section class="meet fade"><h2 class="fab caps c">Meet your<br>facilitator</h2><img class="face" src="/join-assets/facilitator.webp" alt="Lucinda Rae smiling in golden light" loading="lazy"><img class="sig" src="/join-assets/signature.webp" width="800" height="261" alt="Lucinda Rae" loading="lazy">
+<div class="w intro c"><p><b>I’m Lucinda Rae, a mother, an award-winning artist, a brand and web designer of two decades, and the founder of Anointed Rituals, a line of biblically rooted perfumes and oils created to bring women back into the presence of God.</b></p><p>For more than twenty years, I’ve worked as a visual identity designer and photographer, creating brand worlds for industry leaders, visionaries, and world-changing women. I’ve lived inside deadlines, client demands, creative pressure, and the constant pull to give more than my body and heart actually had to give.</p></div>
+<div class="w story"><img src="/join-assets/lucinda.webp" alt="Lucinda Rae lying in the grass covered in flowers" loading="lazy"><div><p><b>I know what it feels like to hold the household, the business, the babies, the bills, the marriage, the calling, the faith — all at once.</b></p><p>I know what it feels like to be grateful for the work, yet bone-tired from carrying it. I know what it feels like to lose pieces of yourself in the giving… and to find your way back home again.</p><p>My own restoration came through art, prayer, anointing, creative ritual, and choosing — day by day — to live from God’s presence instead of depletion. And now I guide other mothers through that same gentle return.</p><p>Through Motherhearted™, I help mothers soften the weight they’ve been carrying, restore their emotional strength, and reconnect with God in the real rhythms of everyday life.</p><p>And when a mother is ready, The Anointed Mother™ becomes the deeper path — where identity, expression, creativity, and calling rise in fullness.</p><p>I’m honored to walk beside you — not as someone who has it all figured out, but as a woman who has lived many lifetimes inside motherhood, art, and devotion… and who believes with her whole heart in the holiness of your journey.</p></div></div></section>
+
+<section class="enroll fade c" id="enroll"><img class="bg" src="/join-assets/enroll-bg.webp" alt="" loading="lazy"><div class="w"><h2 class="fab" data-title>Enrollment opens soon</h2>
+<p>Join Motherhearted™ and receive immediate, lifetime access to all five lessons, guided prayers, creative practices, and your three sacred bonuses.</p>
+<div data-priced hidden><p style="margin-top:1.6em"><b>One-Time Payment:</b> <s data-was></s></p><p class="amt fab" data-price></p><p style="margin:0">(Lifetime access)</p></div>
+<a class="join" data-buy hidden><img src="/join-assets/button.webp" width="738" height="249" alt="Join us inside"></a></div></section>
+</main>
+<footer class="c"><div class="w" style="--m:792px"><p>© Lucinda Rae 2026. All Rights Reserved. | <a href="https://hellolucinda.com/terms-and-conditions/">Terms + Conditions</a> | <a href="https://hellolucinda.com/privacy-policy/">Privacy Policy</a></p><p style="margin-top:1em">There are no refunds. For all programs and masterminds, if you are paying through a payment plan, you are responsible for completing each payment regardless if you leave the program or do not complete it in the time-frame provided.</p></div></footer>
+<script>
+// PRICING: fill these in to open enrollment. Everything on the page updates from here.
+const OFFER={price:"",was:"",label:"Founding price",note:"",checkout:""};
+if(OFFER.price&&OFFER.checkout){
+  document.querySelectorAll('[data-price]').forEach(e=>e.textContent=OFFER.price);
+  document.querySelector('[data-label]').textContent=OFFER.label;
+  if(OFFER.note){const n=document.querySelector('[data-note]');n.append(document.createElement('br'),OFFER.note)}
+  document.querySelector('[data-was]').textContent=OFFER.was;
+  document.querySelector('[data-title]').textContent='Enrollment is open';
+  document.querySelectorAll('[data-priced],[data-buy]').forEach(e=>e.hidden=false);
+  document.querySelector('[data-buy]').href=OFFER.checkout;
+}
+const q=[...document.querySelectorAll('.quotes figure')];let i=0;
+document.querySelectorAll('[data-go]').forEach(b=>b.onclick=()=>{q[i].classList.remove('on');i=(i+ +b.dataset.go+q.length)%q.length;q[i].classList.add('on')});
+if(matchMedia('(prefers-reduced-motion:reduce)').matches)document.querySelector('video').pause();
+</script></body></html>
