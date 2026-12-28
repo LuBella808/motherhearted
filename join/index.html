@@ -80,6 +80,12 @@ h2.caps{font-size:30px;line-height:1.5;font-weight:700}
 .flow .bon{font-size:100px;margin:150px 0 0;line-height:1.2;letter-spacing:.03em}
 .flow .trio{width:min(100% - 20px,1149px);margin:-30px auto -170px}
 .gifts{position:relative;--m:1040px;display:grid;grid-template-columns:repeat(3,1fr);gap:40px;color:#fff;line-height:1.7;letter-spacing:.03em;margin-bottom:56px}.gifts b{display:block}
+/* weeks + circles */
+.weeks{background:var(--cream);color:var(--plum);padding:104px 0 110px}.weeks h2,.circle h2{font-size:60px;margin-bottom:14px}
+.wk{width:min(100% - 56px,1320px);margin:58px auto 0;display:grid;grid-template-columns:repeat(4,1fr);gap:0}.wk article{padding:8px 30px;border-left:1px solid #c9a98f}.wk article:first-child{border:0}
+.wk .caps{font-size:17px;font-weight:700;letter-spacing:.06em;color:#8a2440;line-height:1.4}.wk h3{font-size:42px;margin:12px 0 16px}.wk p+p{margin-top:0}.wk .ti{font-weight:700;font-size:19px;line-height:1.5;margin-bottom:16px}.wk article>p:last-child{font-size:19px;line-height:1.6}
+.circle{background:var(--plum);padding:104px 0 96px}.duo{display:grid;grid-template-columns:1fr 1fr;gap:64px;margin-top:44px}.duo h3{font-size:36px;margin-bottom:16px}.circle p{line-height:1.7}.circle .fine{font-size:16px;margin:56px auto 0;max-width:760px;opacity:.92}
+.plan{margin-top:6px!important}
 /* words */
 .words{background:#052b33;min-height:580px;display:grid;align-items:center;padding:70px 0}.words .bg{opacity:.2}
 .words .w{--m:986px;display:grid;grid-template-columns:52px 1fr 52px;gap:24px;align-items:center}
@@ -103,7 +109,8 @@ h2.caps{font-size:30px;line-height:1.5;font-weight:700}
 .enroll .amt{font-size:70px;color:#047163;line-height:1.1;margin:8px 0}.enroll s{font-weight:700}.enroll .join{--b:420px;margin-top:38px}
 .soon{font-weight:700;margin-top:26px}
 footer{background:#2a0915;color:var(--cream);font-size:13px;line-height:1.8;padding:30px 0}footer a{color:inherit}
-@media(max-width:1199px) and (min-width:821px){
+@media(max-width:1199px) and (min-width:821px){.wk{grid-template-columns:1fr 1fr;gap:48px 0}.wk article:nth-child(3){border:0}
+
 .two{grid-template-columns:44% 1fr}.pair{zoom:.84}.cards{grid-template-columns:1fr 1fr;max-width:760px}.sanct{padding-left:60px;grid-template-columns:55% 1fr}.sanct img{width:300px;right:40px}.petal>div{width:min(431px,92%)}.meet .story{grid-template-columns:38% 1fr}.meet .story img{width:100%}.flow .trio{margin-bottom:-110px}}
 @media(max-width:820px){
 body{font-size:17.5px;line-height:1.55}
@@ -126,6 +133,7 @@ h2.caps{font-size:23px;line-height:1.4}.welcome .card{padding:54px 0 96px}.rose{
 .mission{padding:56px 0 64px}.mission .t{font-size:23px}.mission .mark{margin-bottom:40px}.mission h3{font-size:19px;margin-bottom:10px}.mission p+h3{margin-top:42px}
 .meet{padding:36px 0 56px;font-size:17px;line-height:1.55}.meet h2{font-size:38px;line-height:1.05}.meet .face{width:min(100%,340px);height:auto;aspect-ratio:1;margin-top:26px}.meet .sig{margin-top:-60px}
 .meet .story{grid-template-columns:1fr;gap:32px;margin-top:44px}.meet .story img{width:100%;height:auto;aspect-ratio:305/247;object-position:50% 45%}
+.weeks,.circle{padding:60px 0 64px}.weeks h2,.circle h2{font-size:38px}.wk{grid-template-columns:1fr;margin-top:34px;width:calc(100% - 64px)}.wk article,.wk article:first-child{padding:28px 0;border-left:0;border-top:1px solid #c9a98f}.wk h3{font-size:36px}.duo{grid-template-columns:1fr;gap:40px}.duo h3{font-size:30px}
 .enroll{padding:80px 0 70px;font-size:17.5px}.enroll h2{font-size:48px;margin:0 0 16px}.enroll .join{--b:320px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.join,.quotes figure{transition:none}}
 </style></head><body>
@@ -136,7 +144,7 @@ h2.caps{font-size:23px;line-height:1.4}.welcome .card{padding:54px 0 96px}.rose{
 <p class="lead fab">A devotional path of restoration for the mother who has carried too much, held in divine grace</p>
 <p class="sub caps">Holding everything together. Falling apart inside. This is where you come back to yourself.</p>
 <a class="join" href="#enroll"><img src="/join-assets/button.webp" width="738" height="249" alt="Join us inside"></a>
-<p class="price" data-priced hidden><b><span data-label></span>: <span data-price></span> for lifetime access</b><span data-note></span></p></div></section>
+<p class="price" data-priced hidden><b>Join any day: <span data-price></span></b><br><span data-plan></span></p></div></section>
 
 <section class="welcome fade">
 <div class="card w c"><div class="w"><h2 class="caps">Dear Mother, welcome to the holy ministry of motherhood.</h2>
@@ -155,11 +163,11 @@ h2.caps{font-size:23px;line-height:1.4}.welcome .card{padding:54px 0 96px}.rose{
 <p>Like you’re moving through your days, but not truly living them. Like your heart longs to stay soft and open, but exhaustion keeps closing the door.</p>
 <p>But hear this, mother: you were never meant to carry everything alone.</p><p>And you were never meant to lose yourself in the name of love.</p></div></div>
 <div class="w big fab c"><p>Throughout the journey, you’ll receive Motherhearted teachings, prayers, and creative invitations that meet you where you are in the real rhythms of motherhood.</p>
-<p>Each of the five lessons offers a different kind of nourishment: a softening, a returning, a remembering, a reopening, and a restoring.</p>
+<p>Each week offers a different kind of nourishment: a softening, a returning, a remembering, a reopening, and a restoring.</p>
 <p>Some moments will feel like a gentle breath of reflection.<br>Others will invite you into deeper grounding practices or tender creative rituals that reconnect you to your heart.</p></div></section>
 
 <section class="inside"><img class="bg" src="/join-assets/story-bg.webp" alt="" loading="lazy">
-<div class="card w"><div class="w in c"><h2 class="fab">What You Will Find Inside</h2><p>Inside this gentle 5-lesson Motherhearted™ journey, you’ll receive teachings, prayers, and simple practices designed to restore your emotional strength and help you feel like yourself again.</p></div>
+<div class="card w"><div class="w in c"><h2 class="fab">What You Will Find Inside</h2><p>Inside this gentle 8-week Motherhearted™ journey, you’ll receive teachings, prayers, and simple practices designed to restore your emotional strength and help you feel like yourself again.</p></div>
 <div class="w cols"><ul><li><b>Heart-Softening Reflections:</b> tender guided moments to release tension, guilt, and emotional weight you were never meant to carry.</li><li><b>Sacred Daily Rhythms:</b> short journaling, breath, and prayer practices that bring peace and presence back into your everyday life.</li><li><b>Creative Nourishment:</b> intuitive art-making session and soul-expression invitations to reconnect you with your inner voice and feminine spirit.</li></ul>
 <ul><li><b>Anointing &amp; Blessing Practices:</b> simple, grounding rituals to root you in God’s presence and restore your sense of spiritual safety.</li><li><b>The Motherhearted Rule of Life (Bonus):</b> a gentle template to craft a personal rhythm of rest, self-care, prayer, and emotional tending.</li><li><b>Seasonal Heart Check-Ins:</b> gentle prompts and mini-practices to help you stay emotionally grounded and connected to God’s peace throughout the changing seasons of motherhood.</li></ul></div></div></section>
 
@@ -183,18 +191,22 @@ h2.caps{font-size:23px;line-height:1.4}.welcome .card{padding:54px 0 96px}.rose{
 <section class="petal l" style="background:var(--sand)"><img src="/join-assets/petal-4.webp" alt="" loading="lazy"><div><small class="caps">Petal 4</small><h3 class="fab">Sacred Strength</h3><p>Remembering your worth as a beloved daughter. Finding courage, tenderness, and resilience rooted in God’s love rather than depletion.</p></div></section>
 <section class="petal" style="background:var(--plum)"><img src="/join-assets/petal-5.webp" alt="" loading="lazy"><div><small class="caps">Petal 5</small><h3 class="fab">Presence</h3><p>Living from your center — where faith, clarity, and love meet. The quiet wholeness that naturally arises when your heart has been restored.</p></div></section>
 
+<section class="weeks c"><div class="w" style="--m:900px"><h2 class="fab">Your eight weeks</h2><p>One gentle step at a time, in an order that begins with your own body.</p></div><div class="wk"><article><p class="caps">Weeks 1 and 2</p><h3 class="fab">Stabilize</h3><p class="ti">From Panic to Presence<br>Reclaiming Your Life Force</p><p>Calm your body first, even when the hard text comes in.</p></article><article><p class="caps">Weeks 3 and 4</p><h3 class="fab">Sanctuary</h3><p class="ti">Boundaries as Love<br>The Sanctuary Within</p><p>Find the words for the hard calls, and a place of peace to return to.</p></article><article><p class="caps">Weeks 5 and 6</p><h3 class="fab">Surrender</h3><p class="ti">Surrendering to Divine Timing<br>Trusting the Journey</p><p>Place your child in God’s hands, as many times as you need.</p></article><article><p class="caps">Weeks 7 and 8</p><h3 class="fab">Sacred Identity</h3><p class="ti">Reclaiming Your Identity<br>Becoming Motherhearted</p><p>Remember the woman you are, and carry her forward.</p></article></div></section>
+
 <section class="flow"><img class="bg" src="/join-assets/palm-wall.webp" alt="" loading="lazy">
-<div class="w intro c"><h2 class="fab">How the Experience Flows</h2><p class="caps" style="margin:14px 0 10px">A self-paced devotional journey</p>
-<p style="margin:0">Inside Motherhearted™, you’ll receive five guided teachings — each paired with a simple practice, prayer, or creative invitation that brings softness and peace back into your daily rhythm.</p><p>These lessons are soulful, nourishing, and designed to meet you right where you are in the real textures of motherhood.</p><p>Move at your own pace. There is no rush, no pressure, no falling behind — only a steady return to presence and grace.</p></div>
+<div class="w intro c"><h2 class="fab">How the Experience Flows</h2><p class="caps" style="margin:14px 0 10px">An 8-week guided journey</p>
+<p style="margin:0">Join any day of the year. Your first week opens right away, and a new week opens every seven days, each with a teaching and a simple practice, prayer, or creative invitation.</p><p>The lessons are soulful, nourishing, and designed to meet you right where you are in the real textures of motherhood.</p><p>Move at your own pace. There is no rush, no pressure, no falling behind — only a steady return to presence and grace.</p></div>
 <p class="caps c thru">What you’ll move through</p>
 <div class="cards"><article><img src="/join-assets/flow-1.webp" alt="" loading="lazy"><h3>Motherhearted Exploration</h3><p>Heart-softening reflections and teachings on forgiveness, surrender, and emotional release.</p></article>
 <article><img src="/join-assets/flow-2.webp" alt="" loading="lazy"><h3>Quiet Creative Practice</h3><p>Simple journaling, breath prayer, or intuitive art-making to reconnect you with your inner voice.</p></article>
 <article><img src="/join-assets/flow-3.webp" alt="" loading="lazy"><h3>Everyday Anointing</h3><p>Small grounding rituals that root you in God’s presence and restore your sense of spiritual safety.</p></article>
 <article><img src="/join-assets/flow-4.webp" alt="" loading="lazy"><h3>Embodied Peace</h3><p>Gentle movement or somatic stillness invitations to settle your nervous system and reconnect with your body.</p></article></div>
-<div class="w sanct"><div class="c"><p class="caps">Ongoing</p><h3 class="fab">The Sanctuary Space</h3><p><b>Your private online home with the 5 lessons, guided prayers, and creative rituals.</b><br>Return anytime you need grounding, nourishment, or a moment to breathe.</p></div><img src="/join-assets/phone.webp" width="307" height="600" alt="The Motherhearted audio playing on a phone" loading="lazy"></div>
+<div class="w sanct"><div class="c"><p class="caps">Ongoing</p><h3 class="fab">The Sanctuary Space</h3><p><b>Your private online home with all eight weeks, guided prayers, and creative rituals.</b><br>Return anytime you need grounding, nourishment, or a moment to breathe.</p></div><img src="/join-assets/phone.webp" width="307" height="600" alt="The Motherhearted audio playing on a phone" loading="lazy"></div>
 <h2 class="fab bon c">BONUSES</h2><img class="trio" src="/join-assets/bonuses.webp" width="1600" height="1280" alt="Three bonuses: Rose Healing Heart meditation, Motherhearted Rule of Life template, and Art of Anointing prayer and ritual guide" loading="lazy">
 <div class="w gifts c"><p><b>Healing Heart Audio<br>(Guided Prayer + Sound Journey)</b>A restorative audio to soften your heart, release emotional heaviness, and reconnect with God’s love. Listen anytime you need comfort, grounding, or peace.</p><p style="margin:0"><b>Motherhearted Rule<br>of Life Template</b>A simple sacred framework to gently shape your daily and weekly rhythm of prayer, self-care, and creative devotion so your life feels nourishing instead of draining.</p><p style="margin:0"><b>Anointing Ritual Guide<br>(with Oils and Prayers)</b>A gentle step-by-step guide to create your own anointing ritual at home, with suggested oils, scriptures, and prayers for surrender, blessing, and emotional renewal.</p></div>
 <a class="join" href="#enroll"><img src="/join-assets/button.webp" width="738" height="249" alt="Join us inside"></a></section>
+
+<section class="circle c"><div class="w" style="--m:980px"><h2 class="fab">You won’t walk it alone</h2><div class="duo"><div><h3 class="fab">A private welcome call</h3><p>45 minutes with Lucinda, booked when you’re ready. Together you’ll name what you’re carrying and make a simple peace plan.</p></div><div><h3 class="fab">Live circles, twice a month</h3><p>Come for prayer, questions, and quiet company with other mothers. You’re welcome from your very first week, for six months.</p></div></div><p class="fine">Motherhearted is spiritual support and education. It sits alongside therapy and medical care and isn’t a crisis service. In the U.S., call 911 in an emergency, or call or text 988 for crisis support.</p></div></section>
 
 <section class="words" aria-label="Kind words"><img class="bg" src="/join-assets/testimonial-bg.webp" alt="" loading="lazy"><div class="w">
 <button type="button" data-go="-1" aria-label="Previous"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M20 12H4m6-6-6 6 6 6"/></svg></button>
@@ -217,22 +229,22 @@ h2.caps{font-size:23px;line-height:1.4}.welcome .card{padding:54px 0 96px}.rose{
 <div class="w story"><img src="/join-assets/lucinda.webp" alt="Lucinda Rae lying in the grass covered in flowers" loading="lazy"><div><p><b>I know what it feels like to hold the household, the business, the babies, the bills, the marriage, the calling, the faith — all at once.</b></p><p>I know what it feels like to be grateful for the work, yet bone-tired from carrying it. I know what it feels like to lose pieces of yourself in the giving… and to find your way back home again.</p><p>My own restoration came through art, prayer, anointing, creative ritual, and choosing — day by day — to live from God’s presence instead of depletion. And now I guide other mothers through that same gentle return.</p><p>Through Motherhearted™, I help mothers soften the weight they’ve been carrying, restore their emotional strength, and reconnect with God in the real rhythms of everyday life.</p><p>And when a mother is ready, The Anointed Mother™ becomes the deeper path — where identity, expression, creativity, and calling rise in fullness.</p><p>I’m honored to walk beside you — not as someone who has it all figured out, but as a woman who has lived many lifetimes inside motherhood, art, and devotion… and who believes with her whole heart in the holiness of your journey.</p></div></div></section>
 
 <section class="enroll fade c" id="enroll"><img class="bg" src="/join-assets/enroll-bg.webp" alt="" loading="lazy"><div class="w"><h2 class="fab" data-title>Enrollment opens soon</h2>
-<p>Join Motherhearted™ and receive immediate, lifetime access to all five lessons, guided prayers, creative practices, and your three sacred bonuses.</p>
-<div data-priced hidden><p style="margin-top:1.6em"><b>One-Time Payment:</b> <s data-was></s></p><p class="amt fab" data-price></p><p style="margin:0">(Lifetime access)</p></div>
+<p>Join any day and begin right away. You’ll receive all eight weeks, a private welcome call with Lucinda, six months of live circles, and your three sacred bonuses.</p>
+<div data-priced hidden><p class="amt fab" data-price style="margin-top:34px"></p><p class="plan" data-plan></p><p style="margin-top:6px">Lifetime access to every lesson</p></div>
 <a class="join" data-buy hidden><img src="/join-assets/button.webp" width="738" height="249" alt="Join us inside"></a></div></section>
 </main>
 <footer class="c"><div class="w" style="--m:792px"><p>© Lucinda Rae 2026. All Rights Reserved. | <a href="https://hellolucinda.com/terms-and-conditions/">Terms + Conditions</a> | <a href="https://hellolucinda.com/privacy-policy/">Privacy Policy</a></p><p style="margin-top:1em">There are no refunds. For all programs and masterminds, if you are paying through a payment plan, you are responsible for completing each payment regardless if you leave the program or do not complete it in the time-frame provided.</p></div></footer>
 <script>
-// PRICING: fill these in to open enrollment. Everything on the page updates from here.
-const OFFER={price:"",was:"",label:"Founding price",note:"",checkout:""};
-if(OFFER.price&&OFFER.checkout){
+// PRICING: change the price here. Add the checkout link to switch the join button on.
+const OFFER={price:"$897",plan:"or 3 monthly payments of $329",checkout:""};
+if(OFFER.price){
   document.querySelectorAll('[data-price]').forEach(e=>e.textContent=OFFER.price);
-  document.querySelector('[data-label]').textContent=OFFER.label;
-  if(OFFER.note){const n=document.querySelector('[data-note]');n.append(document.createElement('br'),OFFER.note)}
-  document.querySelector('[data-was]').textContent=OFFER.was;
-  document.querySelector('[data-title]').textContent='Enrollment is open';
-  document.querySelectorAll('[data-priced],[data-buy]').forEach(e=>e.hidden=false);
-  document.querySelector('[data-buy]').href=OFFER.checkout;
+  document.querySelectorAll('[data-plan]').forEach(e=>e.textContent=OFFER.plan);
+  document.querySelectorAll('[data-priced]').forEach(e=>e.hidden=false);
+}
+if(OFFER.checkout){
+  document.querySelector('[data-title]').textContent='Begin today';
+  const b=document.querySelector('[data-buy]');b.href=OFFER.checkout;b.hidden=false;
 }
 const q=[...document.querySelectorAll('.quotes figure')];let i=0;
 document.querySelectorAll('[data-go]').forEach(b=>b.onclick=()=>{q[i].classList.remove('on');i=(i+ +b.dataset.go+q.length)%q.length;q[i].classList.add('on')});
