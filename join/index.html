@@ -237,10 +237,11 @@ h2.caps{font-size:23px;line-height:1.4}.welcome .card{padding:54px 0 96px}.rose{
 <div data-wait><div data-next="/saved"><form class="wl" action="https://app.kartra.com/process/add_lead/DNKFQPAtb29c" method="POST"><label>First name<input type="text" name="first_name" autocomplete="given-name" required></label><label>Email<input type="email" name="email" autocomplete="email" required></label><div style="position:absolute;left:-9999px" aria-hidden="true"><input name="aaddress_url" tabindex="-1" autocomplete="off"></div><button type="submit">Tell me when it opens</button></form></div></div>
 <a class="join" data-buy hidden><img src="/join-assets/button.webp" width="738" height="249" alt="Join us inside"></a></div></section>
 </main>
-<footer class="c"><div class="w" style="--m:792px"><p>© Lucinda Rae 2026. All Rights Reserved. | <a href="https://hellolucinda.com/terms-and-conditions/">Terms + Conditions</a> | <a href="https://hellolucinda.com/privacy-policy/">Privacy Policy</a></p><p style="margin-top:1em">There are no refunds. For all programs and masterminds, if you are paying through a payment plan, you are responsible for completing each payment regardless if you leave the program or do not complete it in the time-frame provided.</p></div></footer>
+<footer class="c"><div class="w" style="--m:792px"><p>© 2027 Lucinda Rae. All Rights Reserved. | <a href="https://hellolucinda.com/terms-and-conditions/">Terms + Conditions</a> | <a href="https://hellolucinda.com/privacy-policy/">Privacy Policy</a></p><p style="margin-top:1em">There are no refunds. For all programs and masterminds, if you are paying through a payment plan, you are responsible for completing each payment regardless if you leave the program or do not complete it in the time-frame provided.</p></div></footer>
+<script src="/shop.js"></script>
 <script>
 // PRICING: change the price here. Add the checkout link to switch the join button on.
-const OFFER={price:"$897",plan:"or 3 monthly payments of $329",checkout:""};
+const OFFER={price:"$897",plan:"or 3 monthly payments of $329",checkout:window.MH&&MH.on("course")?MH.pay.course:""};
 if(OFFER.price){
   document.querySelectorAll('[data-price]').forEach(e=>e.textContent=OFFER.price);
   document.querySelectorAll('[data-plan]').forEach(e=>e.textContent=OFFER.plan);
