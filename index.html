@@ -72,13 +72,12 @@ h1 em,h2 em{font-style:normal}
 :focus-visible{outline:3px solid #f0cf7d;outline-offset:4px}
 .pinkb{background:#d6126f !important;color:#fff !important}.pinkb:hover{background:#ad0b58 !important}
 /* free guide */
-#start{position:relative;isolation:isolate;background:#671d2d;padding:clamp(110px,11vw,150px) 20px clamp(80px,9vw,120px);scroll-margin-top:0}
+#start{position:relative;isolation:isolate;background:#671d2d;padding:clamp(72px,8vw,110px) 20px clamp(80px,9vw,120px);scroll-margin-top:0}
 #start .bgp{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:-2;opacity:.75}
 #start::before{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(180deg,#3a2117 0%,rgba(103,29,45,.35) 26%,rgba(103,29,45,.55) 60%,#671d2d 100%)}
-.gcard{position:relative;max-width:1120px;margin:0 auto;background:#f6f1ea;color:#3d2418;border-radius:65px;display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1fr);gap:clamp(24px,4vw,60px);align-items:center;padding:clamp(56px,6vw,76px) clamp(26px,5vw,68px) 0}
-.gcard .flower{position:absolute;left:50%;top:-78px;width:104px;transform:translateX(-50%)}
-.gtxt{padding-bottom:clamp(44px,5vw,68px)}
-.gcard .start-tab{margin-bottom:-1px;clip-path:inset(0 0 1px 0)}
+.gcard{position:relative;max-width:1120px;margin:0 auto;background:#f6f1ea;color:#3d2418;border-radius:65px;display:grid;grid-template-columns:minmax(0,1.17fr) minmax(0,1fr);gap:0;align-items:center;overflow:hidden;padding:0 clamp(28px,4.6vw,60px) 0 0}
+.gtxt{padding:clamp(48px,5vw,66px) 0}
+.gcard .start-tab{width:96%;margin:clamp(28px,3vw,40px) auto -1px;justify-self:center}
 .gcard .kf{margin:24px 0 0;max-width:none}.gcard .kf label{display:block;font-size:14px;font-weight:600;color:#5d3226}
 .gcard .kf-back{grid-template-columns:1fr 1fr;gap:14px}.gcard .kf-back input{display:block;width:100%;margin-top:6px;padding:15px 16px;font:400 17px Lora,Georgia,serif;color:#2a1512;background:#fff;border:1.5px solid #a98670;border-radius:10px}
 .gcard .kf-back .btn{grid-column:1/-1;border:0;border-radius:999px;background:#d6126f;color:#fff;font:600 14px/1.3 Montserrat,sans-serif;letter-spacing:.13em;text-transform:uppercase;padding:20px 30px;cursor:pointer}.gcard .kf-back .btn:hover{background:#ad0b58}
@@ -93,7 +92,7 @@ h1 em,h2 em{font-style:normal}
 .incl{width:100%;display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:clamp(24px,4vw,56px);align-items:center;text-align:left}
 .incl h3{margin:0 0 10px;font-weight:400;font-size:clamp(28px,2.8vw,36px);line-height:1.2;color:#f6f1ea}.incl p{margin:0 0 28px;font-size:17px;line-height:1.75;color:#f0dfe3}.incl p:last-child{margin:0}
 @media (max-width:900px){.mods{grid-template-columns:1fr 1fr;gap:34px 0}.mods>div:nth-child(3){border:0}}
-@media (max-width:760px){.gcard{grid-template-columns:1fr;border-radius:46px;padding-top:78px}.gcard .flower{width:84px;top:-62px}.gtxt{order:-1;padding-bottom:6px}.gcard .start-tab{max-width:300px;margin:0 auto -1px}.gcard .kf-back{grid-template-columns:1fr}.incl{grid-template-columns:1fr;text-align:center}.mods{border-radius:46px}}
+@media (max-width:760px){.gcard{grid-template-columns:1fr;border-radius:46px;padding:48px 26px 0}.gtxt{order:-1;padding:0 0 26px}.gcard .start-tab{width:calc(100% + 24px);max-width:460px;margin:0 -12px -1px}.gcard .kf-back{grid-template-columns:1fr}.incl{grid-template-columns:1fr;text-align:center}.mods{border-radius:46px}}
 @media (max-width:520px){.mods{grid-template-columns:1fr;gap:0;padding:14px 8px}.mods>div,.mods>div:nth-child(3){border:0;border-top:1px solid #d3b9a2;padding:26px 20px}.mods>div:first-child{border:0}}
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 </style>
@@ -227,7 +226,6 @@ h1 em,h2 em{font-style:normal}
 <section id="start" data-screen-label="Start here">
   <img class="bgp" src="/join-assets/hero.jpg" alt="">
   <div class="gcard">
-    <img class="flower" src="/join-assets/rose-gold.webp" alt="">
     <div class="start-tab"><img src="https://d2uolguxr56s4e.cloudfront.net/img/kartrapages/kp-component/mockup/kp-new-ipad-full-hand.png" alt=""><img class="scr" src="https://d11n7da8rpqbjy.cloudfront.net/yourcreativelife/721002123906When_You_Can_t_Stop_Worrying_About_Your_Adult_Child.jpg" alt="The free guide, 3 Sacred Truths, on a tablet"></div>
     <div class="gtxt">
       <h2 style="margin:0 0 14px;font-weight:400;font-size:clamp(34px,3.9vw,52px);line-height:1.1;color:#671d2d;text-wrap:balance">When you can’t stop worrying about your adult child</h2>
@@ -305,6 +303,7 @@ h1 em,h2 em{font-style:normal}
       <img src="/join-assets/bonuses.webp" alt="Three bonuses: Rose Healing Heart meditation, Motherhearted Rule of Life template, and Art of Anointing prayer and ritual guide" loading="lazy" style="width:100%;aspect-ratio:16/10;object-fit:cover;object-position:50% 0">
       <div><h3 class="fab">A live circle every month</h3><p>We gather the first Tuesday of each month for prayer, a short teaching and your questions.</p><h3 class="fab">Three gifts to keep close</h3><p>A healing meditation, a Rule of Life template, and a prayer and anointing guide.</p></div>
     </div>
+    <img src="/join-assets/rose-gold.webp" alt="" loading="lazy" style="width:118px;height:auto;margin:6px 0 -4px">
     <a href="/join" style="padding:20px 38px;border-radius:999px;background:linear-gradient(135deg,#f3dfae,#cfa155);color:#3a0f22;font-size:13px;font-weight:600;letter-spacing:0.15em;text-transform:uppercase" class="h17">Explore the course</a>
   </div>
 </section>
