@@ -12,13 +12,14 @@
   var pick=$("pick");
   if(pick){
     var now=new Date(),times=[];
-    [[0,12],[0,20],[1,10],[1,20]].forEach(function(x){var d=new Date(now.getFullYear(),now.getMonth(),now.getDate()+x[0],x[1]);if(d-now>45*6e4&&times.length<2)times.push(d)});
-    [0].concat(times).forEach(function(d,i){
-      var l=document.createElement("label"),r=document.createElement("input"),s=document.createElement("span"),b=document.createElement("b"),t=document.createElement("i");
-      r.type="radio";r.name="when";r.value=d?d.getTime():0;r.checked=i===0;b.textContent=d?day(d):"Right now";t.textContent=d?time(d):"Start watching";
-      s.appendChild(b);s.appendChild(t);l.appendChild(r);l.appendChild(s);pick.appendChild(l);
-      r.addEventListener("change",function(){put("when",+r.value)});
+    for(var n=0;n<4;n++)[10,20].forEach(function(h){var d=new Date(now.getFullYear(),now.getMonth(),now.getDate()+n,h);if(d-now>45*6e4&&times.length<5)times.push(d)});
+    [0].concat(times).forEach(function(d){
+      var o=document.createElement("option");o.value=d?d.getTime():0;
+      o.textContent=d?day(d)+(/^To/.test(day(d))?"":", "+d.toLocaleDateString([],{month:"short",day:"numeric"}))+" at "+time(d):"Watch it right now";
+      pick.appendChild(o);
     });
+    pick.addEventListener("change",function(){put("when",+pick.value)});
+    pick.value="0"; window.addEventListener("pageshow",function(){put("when",+pick.value)});
     put("when",0);
     document.addEventListener("input",function(e){if(e.target.name==="first_name")put("name",e.target.value.trim().slice(0,40))});
     if(!LIVE)document.addEventListener("submit",function(e){if(e.target.closest(".kf")){e.preventDefault();location.href="/workshop/watch"+location.search}});
