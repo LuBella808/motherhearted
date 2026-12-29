@@ -8,13 +8,7 @@ window.MASTERCLASS = {
   offerAt: 2100,
   /* Add real words from moms here, with their permission. The section stays hidden until there is at least one.
      Example: { quote: "I slept through the night for the first time in months.", name: "Anna, mom of two" } */
-  quotes: [],
-  /* Made-up samples, only to show the layout. They appear in previews and never on motherhearted.com. */
-  samples: [
-    { quote: "I put my phone in the kitchen and slept until morning. I can’t remember the last time I did that.", name: "J.M." },
-    { quote: "I finally had words for no. I said them kindly, and I didn’t take them back.", name: "T.R." },
-    { quote: "I cried through the prayer at the end. For once, someone was taking care of me.", name: "D.K." }
-  ]
+  quotes: []
 };
 (function(){
   document.addEventListener("DOMContentLoaded",function(){
