@@ -20,7 +20,7 @@ window.MASTERCLASS = {
   document.addEventListener("DOMContentLoaded",function(){
     var box=document.getElementById("moms"), q=window.MASTERCLASS.quotes||[], fake=!q.length&&!window.MASTERCLASS.live;
     if(fake) q=window.MASTERCLASS.samples||[];
-    if(box && q.length){ q.forEach(function(x){ var f=document.createElement("figure"),b=document.createElement("blockquote"),c=document.createElement("figcaption"); b.textContent="“"+x.quote+"”"; c.textContent=x.name+(fake?" (Sample)":""); f.appendChild(b); f.appendChild(c); box.querySelector(".quotes").appendChild(f); }); box.hidden=false; }
+    if(box && q.length){ q.forEach(function(x){ var f=document.createElement("figure"),b=document.createElement("blockquote"),c=document.createElement("figcaption"); b.textContent="“"+x.quote+"”"; c.textContent=x.name; f.appendChild(b); f.appendChild(c); box.querySelector(".quotes").appendChild(f); }); box.hidden=false; document.getElementById("momsNote").hidden=!fake; }
   });
   var v = window.MASTERCLASS.video, live = window.MASTERCLASS.live = /(^|\.)motherhearted\.com$/.test(location.hostname);
   if(!v && live) return;
