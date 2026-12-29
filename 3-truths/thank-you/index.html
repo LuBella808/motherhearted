@@ -18,18 +18,18 @@ h1,h2,p{margin:0}h1,h2{font-family:"NT Fabulous",Lora,serif;font-weight:400;line
 .top>img.bg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:-2;opacity:.5}
 .top::before{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(180deg,rgba(255,255,255,.35) 0%,rgba(255,255,255,.55) 60%,#fff 100%)}
 .logo{width:min(50vw,190px);margin:0 auto 18px}
-.card{max-width:1040px;margin:0 auto;display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1fr);gap:clamp(28px,5vw,70px);align-items:center}
-.card img{width:100%;height:auto;max-width:360px;margin:auto;border-radius:10px;box-shadow:0 26px 50px rgba(77,20,40,.32)}
+.card{max-width:1160px;margin:0 auto;display:grid;grid-template-columns:minmax(0,1.12fr) minmax(0,.88fr);gap:clamp(28px,5vw,70px);align-items:center}
+.card img{width:100%;height:auto;max-width:640px;margin:auto;border-radius:30px;box-shadow:0 26px 50px rgba(77,20,40,.32)}
 h1{color:#671d2d;font-size:clamp(46px,5.4vw,72px);word-spacing:-.06em;margin-bottom:18px}
 .btn{display:block;text-align:center;text-decoration:none;border-radius:999px;background:#b0502f;color:#fff;font-weight:600;font-size:15px;letter-spacing:.1em;text-transform:uppercase;padding:20px 28px;margin:28px 0 16px;transition:background .2s}.btn:hover{background:#8c3c20}
 .alt{font-size:15px;line-height:1.55;text-align:center;text-wrap:balance}
 .next{background:#f8f3ec;padding:clamp(56px,7vw,90px) 24px;text-align:center}
-.next>*{max-width:600px;margin-inline:auto}.next h2{color:#4d0039;font-size:clamp(34px,3.8vw,48px);margin-bottom:16px}
+.row{max-width:1160px;margin:auto;display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:clamp(28px,5vw,64px);align-items:center;text-align:left}.row img{order:1;width:100%;height:auto;border-radius:30px;box-shadow:0 18px 44px rgba(77,20,40,.18)}.next h2{color:#4d0039;font-size:clamp(34px,3.8vw,48px);margin-bottom:16px}
 .gold{display:inline-block;margin-top:28px;padding:18px 34px;border-radius:999px;background:#b0502f;color:#fff;font-size:14px;font-weight:600;letter-spacing:.1em;text-transform:uppercase;text-decoration:none}
 .eye{font-weight:600;font-size:15px;color:#8a2440;margin-bottom:10px}.next .fine{font-size:14px;margin-top:14px;color:#6b4636}.pod{margin-top:34px}.pod a{color:#671d2d;font-weight:600;text-underline-offset:4px}.care{margin-top:44px;padding-top:28px;border-top:1px solid #dccabb;font-size:16px}
 .care a{color:inherit;font-weight:600}
 footer{background:#fff;text-align:center;padding:28px 20px;font-size:14px}footer a{color:inherit}
-@media(max-width:760px){.card{grid-template-columns:1fr}.card img{max-width:220px;order:1}.card>div{text-align:center}}
+.more{background:#f8e7da;padding:clamp(50px,6vw,80px) 24px;text-align:center}.more h2{color:#671d2d;font-size:clamp(36px,4.4vw,56px)}.cards{max-width:1160px;margin:34px auto 0;display:grid;grid-template-columns:1fr 1fr;gap:28px;text-align:left}.cards article{background:#fff;border-radius:30px;overflow:hidden;padding-bottom:30px}.cards img{width:100%;height:auto}.cards h3{font:400 clamp(30px,3vw,40px)/1.1 "NT Fabulous",Lora,serif;color:#671d2d;margin:24px 28px 8px}.cards p{margin:0 28px 14px}.cards a{margin:0 28px;color:#a8472a;font-weight:600;text-underline-offset:4px}.more .care{max-width:640px;margin-inline:auto}@media(max-width:760px){.row,.cards{grid-template-columns:1fr}.row{text-align:center}.row img{order:-1}.card{grid-template-columns:1fr}.card img{max-width:420px;order:1}.card>div{text-align:center}}
 </style>
 </head>
 <body>
@@ -37,7 +37,7 @@ footer{background:#fff;text-align:center;padding:28px 20px;font-size:14px}footer
 <section class="top">
   <img class="bg" src="/palm.jpg" alt="">
   <div class="card">
-    <img src="/3-truths/thank-you/cover.webp" width="910" height="1287" alt="Cover of the free guide, When You Can’t Stop Worrying About Your Adult Child">
+    <img src="/3-truths/guide-marble.webp" width="1448" height="1086" alt="Your free guide, When You Can’t Stop Worrying About Your Adult Child, on marble beside a pink peony">
     <div>
       <h1>Your guide is here</h1>
       <p>Thank you for letting me sit with you for a little while. Pour something warm, find a quiet corner, and read it slowly. Come back to it on the hard days.</p>
@@ -46,17 +46,25 @@ footer{background:#fff;text-align:center;padding:28px 20px;font-size:14px}footer
     </div>
   </div>
 </section>
-<section class="next">
-  <p class="eye">Your next step</p>
+<section class="next"><div class="row">
+  <img src="/workshop/masterclass.webp" width="1448" height="1086" alt="From Panic to Peace on a laptop, with the masterclass workbook">
+  <div><p class="eye">Your next step</p>
   <h2>Come watch From Panic to Peace</h2>
   <p>It’s my free, private masterclass for moms. In about 35 minutes you’ll steady your body, find words for a loving boundary, and leave with one practice for tonight.</p>
   <a class="gold" id="seat" href="/workshop">Yes, save my free seat</a>
-  <p class="fine" id="seatNote">Free. Watch it right now, or come back to it later.</p>
-  <p class="pod">Or listen to <a href="https://motherhearted.substack.com/podcast" target="_blank" rel="noopener">the Motherhearted podcast</a> while you drive or fold laundry.</p>
+  <p class="fine" id="seatNote">Free, and you can come back to it any time.</p></div></div>
+</section>
+<section class="more">
+  <h2>When you want a little more help</h2>
+  <div class="cards">
+    <article><img src="/peace/mockup.webp" width="1448" height="1086" alt="The PEACE Practice guide beside a cup of coffee and a phone" loading="lazy"><h3>The PEACE Practice</h3><p>A one-minute practice to steady yourself before you answer the phone. $27, opening in January.</p><a href="/peace">See The PEACE Practice</a></article>
+    <article><img src="/steady-heart-reset/flatlay.webp" width="1445" height="1089" alt="The Steady Heart Journal with printable pages and a video lesson" loading="lazy"><h3>The Steady Heart Reset</h3><p>Five steps, the words to say and a 33-page journal for your hardest moments. $147, opening in January.</p><a href="/steady-heart-reset">See the Reset</a></article>
+  </div>
+  <p class="pod">You can also listen to <a href="https://motherhearted.substack.com/podcast" target="_blank" rel="noopener">the Motherhearted podcast</a> while you drive or fold laundry.</p>
   <p class="care">If you or your child may be in danger right now, call 911. In the U.S. you can also <a href="tel:988">call</a> or <a href="sms:988">text 988</a> any hour, for yourself or for someone you love.</p>
 </section>
 </main>
-<footer><a href="/"><img class="logo" src="/join-assets/wordmark.webp" alt="Motherhearted home"></a>© Lucinda Rae 2026 · <a href="/">motherhearted.com</a></footer>
+<footer><a href="/"><img class="logo" src="/join-assets/wordmark.webp" alt="Motherhearted home"></a>© 2027 Lucinda Rae · <a href="/">motherhearted.com</a></footer>
 <script>
 /* One click: she has already given her name and email on the guide form in this same visit, so we sign her up for the masterclass and take her straight there. */
 (function(){
