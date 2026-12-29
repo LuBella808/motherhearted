@@ -3,43 +3,45 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>From Panic to Peace: a free masterclass · Motherhearted</title>
-<meta name="description" content="A free masterclass for mothers of struggling grown children, with Lucinda Rae. Learn to love your child without losing yourself.">
+<title>From Panic to Peace: a free masterclass for moms · Motherhearted</title>
+<meta name="description" content="A free, private masterclass for moms of struggling grown children, with Lucinda Rae. Love your child without losing yourself.">
 <link rel="icon" href="/favicon.ico" sizes="32x32"><link rel="icon" href="/favicon.svg" type="image/svg+xml"><link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400;1,400&family=Montserrat:wght@400;500;600&display=swap" rel="stylesheet">
 <script src="/workshop/status.js"></script>
 <style>
 @font-face{font-family:"NT Fabulous";src:url(/join-assets/nt-fabulous.woff) format("woff");font-display:swap}
-*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:#4d0039;color:#f6f1ea;font:400 17px/1.7 Montserrat,sans-serif;-webkit-font-smoothing:antialiased}
-h1,h2,h3,p,ul,figure{margin:0}h1,h2,h3{font-family:"NT Fabulous",Lora,serif;font-weight:400;line-height:1.12;text-wrap:balance}img{display:block;max-width:100%;height:auto}
-:focus-visible{outline:3px solid #f0cf7d;outline-offset:4px}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:#fff;color:#3d2418;font:400 17px/1.7 Montserrat,sans-serif;-webkit-font-smoothing:antialiased}
+h1,h2,h3,p,ul,figure{margin:0}h1,h2,h3{font-family:"NT Fabulous",Lora,serif;font-weight:400;line-height:1.12;text-wrap:balance;color:#4d0039}img{display:block;max-width:100%;height:auto}
+:focus-visible{outline:3px solid #671d2d;outline-offset:4px}
 .open{display:none!important}.is-open .open{display:block!important}.is-open .soon{display:none!important}
 .w{width:min(100% - 44px,var(--m,1080px));margin-inline:auto}.c{text-align:center}h2{font-size:clamp(35px,4.4vw,56px)}
-.top{position:relative;isolation:isolate;background:#671d2d;padding:30px 0 clamp(64px,8vw,104px)}
-.top>.bg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:-2;opacity:.75}
-.top::before{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(180deg,rgba(58,33,23,.9) 0%,rgba(103,29,45,.45) 36%,rgba(103,29,45,.62) 66%,#671d2d 100%)}
-.logo{width:min(56vw,240px);margin:0 auto 34px}
-.hero{background:#f6f1ea;color:#3d2418;border-radius:65px;overflow:hidden;display:grid;grid-template-columns:minmax(0,1.12fr) minmax(0,.88fr)}
-.hero .t{padding:clamp(40px,5vw,66px) clamp(28px,4.6vw,60px)}.hero .ph{width:100%;height:100%;min-height:340px;object-fit:cover}
+.top{position:relative;isolation:isolate;background:#fff;padding:30px 0 clamp(56px,7vw,92px)}
+.top>.bg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:-2;opacity:.5}
+.top::before{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(180deg,rgba(255,255,255,.35) 0%,rgba(255,255,255,.55) 60%,#fff 100%)}
+.logo{width:min(56vw,230px);margin:0 auto clamp(26px,3.4vw,44px)}
+.hero{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);gap:clamp(34px,5.5vw,76px);align-items:center}
+.hero .ph{width:100%;aspect-ratio:4/5;object-fit:cover;border-radius:300px 300px 36px 36px}
 .eye{font-size:15px;font-weight:600;line-height:1.5;color:#8a2440}h1{color:#671d2d;font-size:clamp(50px,6.4vw,86px);line-height:1;margin:12px 0 18px}
 .lead{font-size:clamp(18px,1.7vw,21px);line-height:1.55}.note{margin-top:16px;font-size:16px}
 .kf label{display:block;font-size:14px;font-weight:600;color:#5d3226}.kf .hp{position:absolute;left:-9999px}.kf .fine{font-size:14px;color:#6b4636}
-.kf-back{grid-template-columns:1fr 1fr;gap:14px}.kf-back input{display:block;width:100%;margin-top:6px;padding:15px 16px;font:400 17px Lora,Georgia,serif;color:#2a1512;background:#fff;border:1.5px solid #a98670;border-radius:10px}
+.kf-back{grid-template-columns:1fr 1fr;gap:14px}.kf-back input{display:block;width:100%;margin-top:6px;padding:15px 16px;font:400 17px Montserrat,sans-serif;color:#2a1512;background:#fff;border:1.5px solid #a98670;border-radius:10px}
 .btn{display:inline-block;text-align:center;text-decoration:none;border:0;border-radius:999px;background:#d6126f;color:#fff;font:600 15px/1.3 Montserrat,sans-serif;letter-spacing:.1em;text-transform:uppercase;padding:20px 34px;cursor:pointer;transition:background .2s}.btn:hover{background:#ad0b58}.kf-back .btn{grid-column:1/-1}
-.sec{padding:clamp(64px,8vw,108px) 0}.wine{background:#671d2d}.plum{background:linear-gradient(180deg,#671d2d 0%,#4d0039 100%)}.cream{background:#f6f1ea;color:#3d2418}.cream h2,.cream h3{color:#4d0039}
+.yes{list-style:none;padding:0;margin:34px 0 0;display:grid;gap:18px}.yes li{position:relative;padding-left:44px;font-size:18px;line-height:1.6}.yes li::before{content:"";position:absolute;left:4px;top:6px;width:11px;height:18px;border:solid #d6126f;border-width:0 3px 3px 0;transform:rotate(42deg)}
+.steps{list-style:none;padding:0;margin:44px 0 0;display:grid;grid-template-columns:repeat(3,1fr);gap:36px;counter-reset:s;text-align:center}.steps li{counter-increment:s}.steps li::before{content:counter(s);display:block;font:400 54px/1 "NT Fabulous",Lora,serif;color:#d6126f;margin-bottom:12px}
+.quotes{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,280px),1fr));gap:34px;margin-top:38px}.quotes blockquote{margin:0;font:italic 400 20px/1.6 Lora,serif}.quotes figcaption{margin-top:12px;font-weight:600;font-size:15px}
+.stick{position:fixed;left:0;right:0;bottom:0;z-index:20;padding:10px 14px calc(10px + env(safe-area-inset-bottom));background:rgba(255,255,255,.96);box-shadow:0 -6px 20px rgba(77,0,57,.12);transform:translateY(110%);visibility:hidden;transition:transform .25s,visibility .25s}.stick.on{transform:none;visibility:visible}.stick .btn{display:block;padding:17px 20px}@media(min-width:761px){.stick{display:none}}
+.sec{padding:clamp(64px,8vw,108px) 0}.plum{background:linear-gradient(180deg,#671d2d 0%,#4d0039 100%)}.cream{background:#f8f3ec}.plum{color:#f6f1ea}.plum h2{color:#fff}.plum .last{color:#3d2418}.fl{width:92px;margin:0 auto 22px}.arch{width:100%;aspect-ratio:4/5;object-fit:cover;border-radius:300px 300px 36px 36px}.two{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);gap:clamp(34px,6vw,84px);align-items:center}
 .lines{margin:26px auto 0;font-size:clamp(19px,2vw,23px);line-height:1.6}.lines p+p{margin-top:.9em}
 .learn{display:grid;grid-template-columns:1fr 1fr;gap:clamp(30px,4vw,48px) clamp(34px,6vw,80px);margin-top:46px}.learn h3{font-size:29px;margin-bottom:8px}
-.meth{display:grid;grid-template-columns:repeat(4,1fr);background:#f6f1ea;color:#4b2a35;border-radius:58px;padding:44px 16px;margin-top:40px}.meth>div{padding:0 20px;border-left:1px solid #d3b9a2}.meth>div:first-child{border:0}.meth h3{color:#4d0039;font-size:31px;margin-bottom:10px}.meth p{font-size:16px;line-height:1.55}
-.me{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1fr);gap:clamp(32px,6vw,80px);align-items:center}.me img{width:100%;aspect-ratio:4/5;object-fit:cover;border-radius:240px 240px 30px 30px}.me p{margin-top:18px}
+.meth{display:grid;grid-template-columns:repeat(4,1fr);background:#fff;color:#4b2a35;border-radius:58px;padding:44px 16px;margin-top:40px}.meth>div{padding:0 20px;border-left:1px solid #d3b9a2}.meth>div:first-child{border:0}.meth h3{color:#4d0039;font-size:31px;margin-bottom:10px}.meth p{font-size:16px;line-height:1.55}
 details{border-top:1px solid #d3b9a2;padding:20px 0}details:last-of-type{border-bottom:1px solid #d3b9a2}summary{cursor:pointer;font-weight:600;font-size:18px}details p{margin-top:12px}
-.last{background:#f6f1ea;color:#3d2418;border-radius:58px;padding:clamp(36px,5vw,58px) clamp(24px,5vw,60px)}.last h2{color:#671d2d}
+.last{background:#fff;color:#3d2418;border-radius:58px;padding:clamp(36px,5vw,58px) clamp(24px,5vw,60px)}.plum .last h2{color:#4d0039}
 .care{margin-top:44px;font-size:16px}.care a{color:inherit;font-weight:600}
-.gold{display:inline-block;margin-top:30px;padding:20px 36px;border-radius:999px;background:linear-gradient(135deg,#f3dfae,#cfa155);color:#3a0f22;font-size:14px;font-weight:600;letter-spacing:.1em;text-transform:uppercase;text-decoration:none}
-#player{aspect-ratio:16/9;border-radius:28px;overflow:hidden;background:#1d0714}#player iframe{width:100%;height:100%;border:0;display:block}
-footer{background:#2a0915;text-align:center;padding:28px 20px;font-size:14px}footer a{color:inherit}
+#player{position:relative;aspect-ratio:16/9;border-radius:32px;overflow:hidden;background:#671d2d}#player img{width:100%;height:100%;object-fit:cover;object-position:50% 30%}#player svg{position:absolute;left:50%;top:50%;width:clamp(68px,10vw,112px);transform:translate(-50%,-50%)}#player iframe{width:100%;height:100%;border:0;display:block}
+footer{background:#fff;color:#5d3226;text-align:center;padding:28px 20px;font-size:14px}footer a{color:inherit}
 @media(max-width:900px){.meth{grid-template-columns:1fr 1fr;gap:34px 0}.meth>div:nth-child(3){border:0}}
-@media(max-width:760px){.hero{grid-template-columns:1fr;border-radius:46px}.hero .ph{aspect-ratio:4/3;min-height:0;height:auto}.learn,.me{grid-template-columns:1fr}.me img{max-width:320px;margin:auto}.kf-back{grid-template-columns:1fr}.logo{margin-bottom:24px}}
+@media(max-width:760px){.hero,.two,.learn,.steps{grid-template-columns:1fr}.hero .ph,.arch{max-width:320px;margin:auto}.kf-back{grid-template-columns:1fr}.logo{margin-bottom:24px}}
 @media(max-width:520px){.meth{grid-template-columns:1fr;gap:0;border-radius:46px;padding:12px 8px}.meth>div,.meth>div:nth-child(3){border:0;border-top:1px solid #d3b9a2;padding:24px 18px;text-align:center}.meth>div:first-child{border:0}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 </style>
@@ -49,75 +51,87 @@ footer{background:#2a0915;text-align:center;padding:28px 20px;font-size:14px}foo
 <body>
 <main>
 <section class="top">
-  <img class="bg" src="/join-assets/hero.jpg" alt="">
+  <img class="bg" src="/palm.jpg" alt="">
   <a href="/"><img class="logo" src="/join-assets/wordmark.webp" width="1400" height="273" alt="Motherhearted home"></a>
   <div class="w hero">
     <div class="t">
-      <p class="eye">A free masterclass for mothers of struggling grown children</p>
-      <h1>From panic to peace</h1>
-      <p class="lead">Learn to love your child through the hardest season without losing yourself in it.</p>
+      <p class="eye">From Panic to Peace: a free, private masterclass for moms</p>
+      <h1 style="font-size:clamp(42px,4.7vw,62px);line-height:1.06">Love your struggling grown child without losing yourself</h1>
+      <p class="lead">Learn four gentle steps to steady your body, set a loving boundary and sleep again, even while they’re still finding their way.</p>
       <p class="note soon"><b>Be the first to see it.</b> I’m getting it ready now, and I’ll email you the day it opens.</p>
       <p class="note open"><b>Watch it today.</b> It takes about 45 minutes, and you can pause any time.</p>
-      <div id="join" class="kf" data-label="Save my free seat"><div class="kf-real"><div class="kartra_optin_containerfc490ca45c00b1249bbe3554a4fdf6fb"></div></div><form class="kf-back" action="https://app.kartra.com/process/add_lead/OUqHonjKXRa4" method="POST" target="_top"><label>First name<input name="first_name" autocomplete="given-name" required></label><label>Email<input type="email" name="email" autocomplete="email" required></label><div class="hp" aria-hidden="true"><input name="aaddress_url" tabindex="-1" autocomplete="off"></div><button class="btn" type="submit">Save my free seat</button></form><p class="fine">Free. Unsubscribe any time.</p></div>
+      <div id="join" class="kf" data-label="Yes, save my free seat"><div class="kf-real"><div class="kartra_optin_containerfc490ca45c00b1249bbe3554a4fdf6fb"></div></div><form class="kf-back" action="https://app.kartra.com/process/add_lead/OUqHonjKXRa4" method="POST" target="_top"><label>First name<input name="first_name" autocomplete="given-name" required></label><label>Email<input type="email" name="email" autocomplete="email" required></label><div class="hp" aria-hidden="true"><input name="aaddress_url" tabindex="-1" autocomplete="off"></div><button class="btn" type="submit">Yes, save my free seat</button></form><p class="fine">Free and private. Your name is never shown, and you can unsubscribe any time.</p></div>
     </div>
-    <img class="ph" src="/funnel-assets/tree.webp" alt="Lucinda Rae resting against an old tree with her eyes closed" style="object-position:50% 25%">
+    <img class="ph" src="/lu-headshot.jpg" alt="Lucinda Rae smiling warmly, her chin resting on her hand" style="object-position:50% 20%">
   </div>
 </section>
-<section class="sec wine c">
+<section class="sec cream c">
   <div class="w" style="--m:720px">
+    <img class="fl" src="/join-assets/red-rose.webp" alt="" loading="lazy">
     <h2>It’s 2 a.m. and your phone is in your hand</h2>
     <div class="lines"><p>You’re checking to see if they’ve been online.</p><p>You’ve driven by, just to see if the lights are on.</p><p>You’ve sat in your car because you couldn’t carry it all inside.</p><p>You love them so much, and there is very little left of you.</p></div>
   </div>
 </section>
-<section class="sec cream">
-  <div class="w">
-    <h2 class="c">What we’ll do together</h2>
-    <div class="learn">
-      <div><h3>Name three beliefs that keep you stuck</h3><p>One of them is “If I love them enough, they’ll get better.” You’ll hear what is true instead.</p></div>
-      <div><h3>Help your body stand down</h3><p>See why you’re always bracing for the next call, and how to steady yourself before you answer it.</p></div>
-      <div><h3>Practice on one real moment</h3><p>Bring a text, a call, or a night you keep replaying. We’ll walk through it step by step.</p></div>
-      <div><h3>Leave with something for tonight</h3><p>You’ll have one simple practice, called PEACE, to use the next time fear rises.</p></div>
-    </div>
-    <p class="c" style="margin-top:46px"><a class="btn" href="#join">Save my free seat</a></p>
-  </div>
-</section>
-<section class="sec plum">
-  <div class="w">
-    <h2 class="c">Four ways back to yourself</h2>
-    <p class="c" style="max-width:560px;margin:16px auto 0">This is the Motherhearted Method. When fear rises, you start at the first one.</p>
-    <div class="meth">
-      <div><h3>Stabilize</h3><p>Return to your body.</p></div>
-      <div><h3>Sanctuary</h3><p>Create sacred boundaries.</p></div>
-      <div><h3>Surrender</h3><p>Release them to God.</p></div>
-      <div><h3>Sacred identity</h3><p>Remember who you are.</p></div>
-    </div>
-  </div>
-</section>
-<section class="sec cream">
-  <div class="w me">
-    <img src="/lu-headshot.jpg" alt="Lucinda Rae smiling, her chin resting on her hand" loading="lazy">
+<section class="sec">
+  <div class="w two">
     <div><h2>I’ve walked this road too</h2>
-      <p>Hi, I’m Lucinda Rae. I spent years pouring myself out for my children through seasons I never imagined: hospital rooms, relapse, a courtroom, a prison visiting hall. Somewhere along the way there was very little of me left.</p>
-      <p>I made this for the mother who is there now. I’m speaking to you as a mom, with prayer, honesty and the practices that helped me breathe again.</p></div>
+      <p style="margin-top:20px">Hi, I’m Lucinda Rae. I spent years pouring myself out for my children through seasons I never imagined: hospital rooms, relapse, a courtroom, a prison visiting hall. Somewhere along the way there was very little of me left.</p>
+      <p style="margin-top:18px">I made this for the mom who is there now. I’m speaking to you as a mother, with prayer, honesty and the practices that helped me breathe again.</p>
+      <p style="margin-top:30px"><a class="btn" href="#join">Yes, save my free seat</a></p></div>
+    <img class="arch" src="/funnel-assets/tree.webp" alt="Lucinda Rae resting against an old tree with her eyes closed" loading="lazy" style="object-position:40% 25%">
   </div>
 </section>
-<section class="sec cream" style="padding-top:0">
+<section class="sec cream">
+  <div class="w">
+    <h2 class="c">Inside, we’ll do four things together</h2>
+    <div class="learn">
+      <div><h3>Name the beliefs that keep you stuck</h3><p>One of them is “If I love them enough, they’ll get better.” You’ll hear what is true instead.</p></div>
+      <div><h3>Help your body stand down</h3><p>See why you’re always bracing for the next call, and how to steady yourself before you answer it.</p></div>
+      <div><h3>Find words for a loving boundary</h3><p>Borrow a simple sentence you can say or text on a hard day, without a fight or a long explanation.</p></div>
+      <div><h3>Leave with something for tonight</h3><p>You’ll have one short practice, called PEACE, to use the next time fear rises.</p></div>
+    </div>
+  </div>
+</section>
+<section class="sec">
+  <div class="w two">
+    <div><h2>This is for you if</h2>
+    <ul class="yes">
+      <li>Your grown son or daughter is struggling with addiction, mental illness, incarceration or a season you can’t explain</li>
+      <li>You feel responsible for keeping everything from falling apart</li>
+      <li>You feel guilty when you rest, laugh or say no</li>
+      <li>You want to stay close to your child and come back to yourself</li>
+    </ul>
+    <p style="margin-top:40px"><a class="btn" href="#join">Yes, save my free seat</a></p></div>
+    <img class="arch" src="/join-assets/petal-5.webp" alt="Soft pink sky over a quiet sea" loading="lazy">
+  </div>
+</section>
+<section class="sec" id="moms" hidden><div class="w"><h2 class="c">Words from other moms</h2><div class="quotes"></div></div></section>
+<section class="sec cream">
+  <div class="w c" style="--m:980px">
+    <h2>How it works</h2>
+    <ol class="steps"><li>Tell me your first name and where to send it.</li><li><span class="soon">I’ll email you the day it opens.</span><span class="open">Your masterclass opens right away.</span></li><li>Watch in private, on your phone or laptop. Pause and come back whenever you need to.</li></ol>
+  </div>
+</section>
+<section class="sec">
   <div class="w" style="--m:760px">
     <h2 style="margin-bottom:28px">You may be wondering</h2>
-    <details><summary>Is it really free?</summary><p>Yes. Near the end I’ll tell you about my Motherhearted course, in case you’d like to keep going. The masterclass is yours either way.</p></details>
+    <details><summary>Will anyone know I signed up?</summary><p>No. You’ll watch a recording by yourself. There’s no camera, no chat, and your name is never shown.</p></details>
+    <details><summary>I’ve already tried everything. How is this different?</summary><p>I know that feeling. This time is about you: your body, your sleep and your peace, while your child finds their own way.</p></details>
     <details><summary>What if my child and I aren’t speaking?</summary><p>You’re welcome here. Everything we practice is for you, and none of it depends on your child taking part.</p></details>
     <details><summary>Is it faith-based?</summary><p>Yes. I talk about God and we pray together. Come with whatever faith you have today, even if it feels thin.</p></details>
-    <details><summary>Will anyone see me?</summary><p>No. You’ll watch a recording, so there’s no camera and no one to face. You can watch in your pajamas.</p></details>
+    <details><summary>Is it really free?</summary><p>Yes. Near the end I’ll tell you about my Motherhearted course, in case you’d like to keep going. The masterclass is yours either way.</p></details>
   </div>
 </section>
 <section class="sec plum">
   <div class="w" style="--m:760px">
-    <div class="last"><h2 class="c">You were never meant to carry this alone</h2><div class="kf" data-label="Save my free seat"><div class="kf-real"><div class="kartra_optin_containerfc490ca45c00b1249bbe3554a4fdf6fb"></div></div><form class="kf-back" action="https://app.kartra.com/process/add_lead/OUqHonjKXRa4" method="POST" target="_top"><label>First name<input name="first_name" autocomplete="given-name" required></label><label>Email<input type="email" name="email" autocomplete="email" required></label><div class="hp" aria-hidden="true"><input name="aaddress_url" tabindex="-1" autocomplete="off"></div><button class="btn" type="submit">Save my free seat</button></form><p class="fine">Free. Unsubscribe any time.</p></div></div>
+    <div class="last" id="last"><h2 class="c">You were never meant to carry this alone</h2><div class="kf" data-label="Yes, save my free seat"><div class="kf-real"><div class="kartra_optin_containerfc490ca45c00b1249bbe3554a4fdf6fb"></div></div><form class="kf-back" action="https://app.kartra.com/process/add_lead/OUqHonjKXRa4" method="POST" target="_top"><label>First name<input name="first_name" autocomplete="given-name" required></label><label>Email<input type="email" name="email" autocomplete="email" required></label><div class="hp" aria-hidden="true"><input name="aaddress_url" tabindex="-1" autocomplete="off"></div><button class="btn" type="submit">Yes, save my free seat</button></form><p class="fine">Free and private. Your name is never shown, and you can unsubscribe any time.</p></div></div>
     <p class="care c">This is spiritual support and education. It isn’t therapy or a crisis service. If you or your child may be in danger, call 911. In the U.S. you can also <a href="tel:988">call</a> or <a href="sms:988">text 988</a> any hour.</p>
   </div>
 </section>
 </main>
 <footer>© Lucinda Rae 2026 · <a href="/">motherhearted.com</a> · <a href="https://hellolucinda.com/terms-and-conditions/">Terms</a> · <a href="https://hellolucinda.com/privacy-policy/">Privacy</a></footer>
+<div class="stick" id="stick"><a class="btn" href="#join">Yes, save my free seat</a></div>
+<script>(function(){var s=document.getElementById('stick'),a=document.getElementById('join'),b=document.getElementById('last');if(!('IntersectionObserver' in window))return;var v={};var o=new IntersectionObserver(function(e){e.forEach(function(x){v[x.target.id]=x.isIntersecting});var past=a.getBoundingClientRect().bottom<0;s.classList.toggle('on',past&&!v.last)},{threshold:0});o.observe(a);o.observe(b)})()</script>
 <script async src="https://app.kartra.com/optin/OUqHonjKXRa4"></script>
 <script>/* swaps in the real Kartra form once it has loaded */(function(){var n=0,t=setInterval(function(){document.querySelectorAll('.kf:not(.ok)').forEach(function(k){var b=k.querySelector('.kartra_optin_submit_btn_text'),f=k.querySelector('.kf-back');if(!b||(f&&(f.contains(document.activeElement)||f.elements.first_name.value||f.elements.email.value)))return;if(k.dataset.label)b.textContent=k.dataset.label;k.querySelectorAll('.kf-real input').forEach(function(i){if(i.name=='first_name'){i.placeholder='First name';i.autocomplete='given-name';i.setAttribute('aria-label','First name')}if(i.name=='email'){i.placeholder='Email';i.autocomplete='email';i.inputMode='email';i.setAttribute('aria-label','Email')}});k.classList.add('ok')});if(++n>100)clearInterval(t)},200)})()</script>
 </body></html>
