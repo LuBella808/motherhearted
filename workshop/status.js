@@ -2,8 +2,10 @@
    Example: "https://player.vimeo.com/video/123456789" */
 window.MASTERCLASS = {
   video: "",
-  /* When the course offer appears, in seconds of video. 2100 = 35 minutes in. Set it to the moment you start talking about the course. */
-  offerAt: 2100,
+  /* When the course offer appears, in seconds of video. 1500 = 25 minutes in. */
+  offerAt: 1500,
+  /* When each of the four parts begins, in seconds. Change these to match the recording. */
+  parts: [0, 420, 840, 1200],
   /* Add real words from moms here, with their permission. The section stays hidden until there is at least one.
      Example: { quote: "I slept through the night for the first time in months.", name: "Anna, mom of two" } */
   quotes: []

@@ -18,7 +18,10 @@
       o.textContent=d?day(d)+(/^To/.test(day(d))?"":", "+d.toLocaleDateString([],{month:"short",day:"numeric"}))+" at "+time(d):"Watch it right now";
       pick.appendChild(o);
     });
-    pick.addEventListener("change",function(){put("when",+pick.value)});
+    var starts=$("starts"),say=function(){var w=+pick.value;starts.hidden=!w;if(!w)return;
+      var m=Math.max(0,Math.ceil((w-Date.now())/6e4)),d=Math.floor(m/1440),h=Math.floor(m/60)%24,p=function(n,t){return n+" "+t+(n===1?"":"s")};
+      starts.textContent="Starts in "+(d?p(d,"day")+", ":"")+(h?p(h,"hour")+" and ":"")+p(m%60,"minute")};
+    pick.addEventListener("change",function(){put("when",+pick.value);say()});say();setInterval(say,20000);
     pick.value="0"; window.addEventListener("pageshow",function(){put("when",+pick.value)});
     put("when",0);
     document.addEventListener("input",function(e){if(e.target.name==="first_name")put("name",e.target.value.trim().slice(0,40))});
@@ -44,7 +47,9 @@
 
   function offer(){if(!$("offer").hidden)return;$("offer").hidden=false;$("ready").hidden=false;put("offer",1)}
   var box=$("player"),v=C.video,at=C.offerAt,last=0;
-  function progress(s,dur){if(Math.abs(s-last)>=5){last=s;put("at",s)}if(s>=at||(dur&&s>=dur*.95))offer()}
+  var li=document.querySelectorAll(".parts li"),P=C.parts||[];
+  function part(n){li.forEach(function(e,i){e.className=i<n?"done":i===n?"now":""});$("where").textContent=n<4?"Part "+(n+1)+" of 4":"Thank you for being here"}
+  function progress(s,dur){var n=0;P.forEach(function(x,i){if(s>=x)n=i});part(dur&&s>=dur-2?4:n);if(Math.abs(s-last)>=5){last=s;put("at",s)}if(s>=at||(dur&&s>=dur*.95))offer()}
   var back=get("at")||0;
   if(v&&/\.(mp4|webm|mov)(\?|$)/i.test(v)){
     box.textContent="";var m=document.createElement("video");m.src=v;m.controls=true;m.playsInline=true;m.preload="metadata";box.appendChild(m);
@@ -62,8 +67,8 @@
     $("play").onclick=function(){
       if(LIVE){box.classList.add("on");$("slide").textContent="Your masterclass will play right here. I’ll email you as soon as it’s on.";offer();return}
       var L=["Name the beliefs that keep you stuck","Help your body stand down","Find words for a loving boundary","Leave with something for tonight"],i=0;
-      box.classList.add("on");$("slide").textContent=L[0];
-      var t=setInterval(function(){i++;$("bar").style.width=Math.min(100,i*25)+"%";if(L[i])$("slide").textContent=L[i];if(i===3)offer();if(i>=4){clearInterval(t);box.classList.remove("on");$("bar").style.width=0}},2500);
+      box.classList.add("on");$("slide").textContent=L[0];part(0);
+      var t=setInterval(function(){i++;$("bar").style.width=Math.min(100,i*25)+"%";part(i);if(L[i])$("slide").textContent=L[i];if(i===3)offer();if(i>=4){clearInterval(t);box.classList.remove("on");$("bar").style.width=0}},2500);
     };
   }
   if(seen&&LIVE)offer();
@@ -71,9 +76,9 @@
   var n=$("notes");n.value=get("notes")||"";n.addEventListener("input",function(){put("notes",n.value)});
   $("saveNotes").onclick=function(){var a=document.createElement("a");a.href=URL.createObjectURL(new Blob([n.value],{type:"text/plain"}));a.download="My masterclass notes.txt";a.click();setTimeout(function(){URL.revokeObjectURL(a.href)},2000)};
   $("send").onclick=function(){location.href="mailto:lucinda@hellolucinda.com?subject="+encodeURIComponent("A question from the masterclass")+"&body="+encodeURIComponent($("ask").value)};
-  var tabs=[$("tn"),$("ta")];
+  var tabs=[$("tc"),$("tn"),$("ta")];
   tabs.forEach(function(b,i){b.onclick=function(){tabs.forEach(function(x,j){x.setAttribute("aria-selected",i===j);x.tabIndex=i===j?0:-1;$(x.getAttribute("aria-controls")).hidden=i!==j})};
-    b.onkeydown=function(e){if(e.key==="ArrowRight"||e.key==="ArrowLeft"){tabs[1-i].click();tabs[1-i].focus()}}});
+    b.onkeydown=function(e){var d=e.key==="ArrowRight"?1:e.key==="ArrowLeft"?2:0;if(d){var t=tabs[(i+d)%3];t.click();t.focus()}}});
 
   if(!LIVE){$("demo").hidden=false;$("d1").onclick=function(){show("lobby");scrollTo(0,0)};$("d2").onclick=function(){$("offer").hidden=$("ready").hidden=true;show("room");scrollTo(0,0)};$("d3").onclick=function(){show("room");offer();$("offer").scrollIntoView()}}
   show(when>Date.now()?"lobby":"room");
