@@ -60,6 +60,7 @@
     }else offer(); /* other players can't report the time, so the offer simply shows */
   }else{ /* preview stand-in until there is a recording */
     $("play").onclick=function(){
+      if(LIVE){box.classList.add("on");$("slide").textContent="Your masterclass will play right here. I’ll email you as soon as it’s on.";offer();return}
       var L=["Name the beliefs that keep you stuck","Help your body stand down","Find words for a loving boundary","Leave with something for tonight"],i=0;
       box.classList.add("on");$("slide").textContent=L[0];
       var t=setInterval(function(){i++;$("bar").style.width=Math.min(100,i*25)+"%";if(L[i])$("slide").textContent=L[i];if(i===3)offer();if(i>=4){clearInterval(t);box.classList.remove("on");$("bar").style.width=0}},2500);
