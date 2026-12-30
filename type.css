@@ -1,0 +1,11 @@
+/* Big headlines on every Motherhearted page: Gloock, the font from the Companion cover.
+   Remove this file's link from a page to go back to the thinner font there. */
+@font-face{font-family:Gloock;src:url(/join-assets/gloock.woff2) format("woff2");font-display:swap}
+h1,h1 *,h2,h2 *{font-family:Gloock,"NT Fabulous",Lora,serif!important;font-weight:400!important;letter-spacing:-.018em!important;word-spacing:0!important;-webkit-text-stroke:0!important}
+h1,h2{text-wrap:balance}
+/* Gloock has no italic, so slanted words use Lora */
+h1 em:not([style*="normal"]),h2 em:not([style*="normal"]){font-family:Lora,Georgia,serif!important;font-style:italic;letter-spacing:-.01em!important}
+/* the thinner font could sit closer together than this one */
+h1.big,h2.big,.big{line-height:.97!important}
+.rs h2,.reset h2{line-height:1!important}
+@media(max-width:560px){.hero .big{font-size:clamp(38px,12.4vw,56px)!important}}
